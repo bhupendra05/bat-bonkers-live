@@ -1,5 +1,5 @@
 {
- "at": 1795884572859,
+ "at": 1795909105529,
  "list": [
   {
    "id": "espn-1528706",
@@ -43,7 +43,7 @@
    "b": "India",
    "start": 1795730400000,
    "venue": "Hagley Oval, Christchurch",
-   "status": "Stumps",
+   "status": "Live",
    "sq": {
     "New Zealand": [
      [
@@ -175,25 +175,25 @@
       0
      ],
      [
-      "Akash Deep",
-      "bowl",
-      1,
-      0
-     ],
-     [
       "Anshul Kamboj",
       "all",
       1,
       0
      ],
      [
-      "Jasprit Bumrah",
+      "Akash Deep",
       "bowl",
       1,
       0
      ],
      [
       "Gurnoor Brar",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Jasprit Bumrah",
       "bowl",
       1,
       0
@@ -1504,6 +1504,104 @@
      [
       "Mitchell Starc",
       "bowl",
+      0,
+      0
+     ]
+    ],
+    "New Zealand": [
+     [
+      "Tom Latham",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Tom Blundell",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Devon Conway",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Jacob Duffy",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Matthew Fisher",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Dean Foxcroft",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Matt Henry",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kyle Jamieson",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Daryl Mitchell",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Henry Nicholls",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Will O’Rourke",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Glenn Phillips",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Michael Rae",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Rachin Ravindra",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Nathan Smith",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Will Young",
+      "bat",
       0,
       0
      ]
