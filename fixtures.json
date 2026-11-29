@@ -1,16 +1,15 @@
 {
- "at": 1795909105529,
+ "at": 1795936508612,
  "list": [
   {
-   "id": "espn-1528706",
+   "id": "cur-Australia-England-20261121",
    "name": "Australia vs England, 1st T20I",
-   "series": "England tour of Australia 2026/27 · 1st T20I",
+   "series": "England tour of Australia 2026 · 1st T20I",
    "fmt": "t20",
    "a": "Australia",
    "b": "England",
    "start": 1795248900000,
-   "venue": "Melbourne Cricket Ground",
-   "status": "Result"
+   "venue": "Melbourne Cricket Ground, Melbourne"
   },
   {
    "id": "espn-1525663",
@@ -43,7 +42,7 @@
    "b": "India",
    "start": 1795730400000,
    "venue": "Hagley Oval, Christchurch",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "New Zealand": [
      [
@@ -199,6 +198,12 @@
       0
      ],
      [
+      "Prasidh Krishna",
+      "bowl",
+      1,
+      0
+     ],
+     [
       "Ravindra Jadeja",
       "all",
       0,
@@ -213,12 +218,6 @@
      [
       "Nitish Kumar Reddy",
       "all",
-      0,
-      0
-     ],
-     [
-      "Prasidh Krishna",
-      "bowl",
       0,
       0
      ],
