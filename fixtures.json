@@ -1,5 +1,5 @@
 {
- "at": 1795997020530,
+ "at": 1796025838262,
  "list": [
   {
    "id": "espn-1525663",
@@ -32,7 +32,7 @@
    "b": "India",
    "start": 1795730400000,
    "venue": "Hagley Oval, Christchurch",
-   "status": "Lunch"
+   "status": "Stumps"
   },
   {
    "id": "espn-1528708",
@@ -1831,187 +1831,7 @@
    "b": "Namibia",
    "start": 1797048900000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Scheduled",
-   "sq": {
-    "Canada": [
-     [
-      "Hamza Tariq",
-      "wk",
-      0,
-      1
-     ],
-     [
-      "Aaditya Varadarajan",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Toby Albert",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Ali Nadeem",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Warren Campbell",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Samit Gohel",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kaleem Sana",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nicholas Kirton",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Akhil Kumar",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Yuvraaj Samra",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Sheel Patel",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Shivam Sharma",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Sukhjinder Singh",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Harsh Thaker",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Zahid Shirzad",
-      "bowl",
-      0,
-      0
-     ]
-    ],
-    "Namibia": [
-     [
-      "Gerhard Erasmus",
-      "all",
-      0,
-      1
-     ],
-     [
-      "Tim Short",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Jan Balt",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Jack Brassell",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Jan Frylinck",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Zane Green",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Max Heingo",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Malan Kruger",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Willem Myburgh",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Bernard Scholtz",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "JJ Smit",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Louren Steenkamp",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Ruben Trumpelmann",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Michael van Lingen",
-      "bat",
-      0,
-      0
-     ]
-    ]
-   }
+   "status": "Scheduled"
   },
   {
    "id": "espn-1525668",
@@ -2937,7 +2757,193 @@
    "b": "Uganda",
    "start": 1797826500000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Canada": [
+     [
+      "Hamza Tariq",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Aaditya Varadarajan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Toby Albert",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ali Nadeem",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Warren Campbell",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Samit Gohel",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Kaleem Sana",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nicholas Kirton",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Akhil Kumar",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Yuvraaj Samra",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Sheel Patel",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Shivam Sharma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Sukhjinder Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Harsh Thaker",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Zahid Shirzad",
+      "bowl",
+      0,
+      0
+     ]
+    ],
+    "Uganda": [
+     [
+      "Riazat Ali Shah",
+      "all",
+      0,
+      1
+     ],
+     [
+      "Joseph Baguma",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Bilal Hassan",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Cosmas Kyewuta",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Juma Miyagi",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Charles Musemez",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Matthew Musinguzi",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Dinesh Nakrani",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Robinson Obuya",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Olipa Gerald",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Sarvesh Patil",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Raghav Dhawan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Alpesh Ramjani",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Sumeet Verma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Kenneth Waiswa",
+      "all",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1529238",
