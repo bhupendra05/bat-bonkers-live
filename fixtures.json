@@ -1,5 +1,5 @@
 {
- "at": 1796025838262,
+ "at": 1796073611604,
  "list": [
   {
    "id": "espn-1525663",
@@ -43,145 +43,7 @@
    "b": "England",
    "start": 1795767300000,
    "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
-   "status": "Result",
-   "sq": {
-    "Australia": [
-     [
-      "Mitchell Marsh",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Jake Fraser-McGurk",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sam Harper",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Nikhil Chaudhary",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tim David",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Joel Davies",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Mitchell Owen",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Ben Dwarshuis",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Adam Zampa",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Riley Meredith",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Billy Stanlake",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "England": [
-     [
-      "Phil Salt",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Aneurin Donald",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Harry Brook",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Tom Banton",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jordan Cox",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "James Coles",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sam Curran",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Liam Dawson",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Jamie Overton",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Adil Rashid",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Henry Crocombe",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1528709",
@@ -745,7 +607,7 @@
    "fmt": "odi",
    "a": "Namibia",
    "b": "Uganda",
-   "start": 1796357700000,
+   "start": 1796355000000,
    "venue": "Mulpani Cricket Ground",
    "status": "Scheduled",
    "sq": {
@@ -1139,7 +1001,7 @@
    "fmt": "odi",
    "a": "Nepal",
    "b": "Uganda",
-   "start": 1796530500000,
+   "start": 1796527800000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
    "status": "Scheduled",
    "sq": {
@@ -1829,9 +1691,189 @@
    "fmt": "odi",
    "a": "Canada",
    "b": "Namibia",
-   "start": 1797048900000,
+   "start": 1797046200000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Canada": [
+     [
+      "Hamza Tariq",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Aaditya Varadarajan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Toby Albert",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ali Nadeem",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Warren Campbell",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Samit Gohel",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Kaleem Sana",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nicholas Kirton",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Akhil Kumar",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Yuvraaj Samra",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Sheel Patel",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Shivam Sharma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Sukhjinder Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Harsh Thaker",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Zahid Shirzad",
+      "bowl",
+      0,
+      0
+     ]
+    ],
+    "Namibia": [
+     [
+      "Gerhard Erasmus",
+      "all",
+      0,
+      1
+     ],
+     [
+      "Tim Short",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Jan Balt",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Jack Brassell",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jan Frylinck",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Zane Green",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Max Heingo",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Malan Kruger",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Willem Myburgh",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Bernard Scholtz",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "JJ Smit",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Louren Steenkamp",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ruben Trumpelmann",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Michael van Lingen",
+      "bat",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1525668",
@@ -2049,7 +2091,7 @@
    "fmt": "odi",
    "a": "Nepal",
    "b": "Canada",
-   "start": 1797221700000,
+   "start": 1797219000000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
    "status": "Scheduled",
    "sq": {
@@ -2553,7 +2595,7 @@
    "fmt": "odi",
    "a": "Nepal",
    "b": "Namibia",
-   "start": 1797567300000,
+   "start": 1797564600000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
    "status": "Scheduled",
    "sq": {
@@ -2755,7 +2797,7 @@
    "fmt": "odi",
    "a": "Canada",
    "b": "Uganda",
-   "start": 1797826500000,
+   "start": 1797823800000,
    "venue": "Mulpani Cricket Ground",
    "status": "Scheduled",
    "sq": {
