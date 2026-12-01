@@ -1,17 +1,6 @@
 {
- "at": 1796073611604,
+ "at": 1796122115143,
  "list": [
-  {
-   "id": "espn-1525663",
-   "name": "South Africa vs Bangladesh, 2nd Test",
-   "series": "Bangladesh tour of South Africa 2026/27 · 2nd Test",
-   "fmt": "test",
-   "a": "South Africa",
-   "b": "Bangladesh",
-   "start": 1795420800000,
-   "venue": "SuperSport Park, Centurion",
-   "status": "Result"
-  },
   {
    "id": "espn-1528707",
    "name": "Australia vs England, 2nd T20I",
@@ -32,7 +21,7 @@
    "b": "India",
    "start": 1795730400000,
    "venue": "Hagley Oval, Christchurch",
-   "status": "Stumps"
+   "status": "Result"
   },
   {
    "id": "espn-1528708",
@@ -203,47 +192,77 @@
    "b": "Bangladesh",
    "start": 1796112000000,
    "venue": "Buffalo Park, KuGumpo City",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "South Africa": [
      [
-      "Keshav Maharaj",
-      "bowl",
-      0,
-      1
-     ],
-     [
-      "Corbin Bosch",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Eathan Bosch",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Dewald Brevis",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Quinton de Kock",
       "wk",
-      0,
+      1,
+      0
+     ],
+     [
+      "Lhuan-dre Pretorius",
+      "wk",
+      1,
       0
      ],
      [
       "Tony de Zorzi",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Tristan Stubbs",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Dewald Brevis",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Sinethemba Qeshile",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Corbin Bosch",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Duan Jansen",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Keshav Maharaj",
+      "bowl",
+      1,
+      1
+     ],
+     [
+      "Lungi Ngidi",
+      "bowl",
+      1,
       0
      ],
      [
       "Bjorn Fortuin",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Eathan Bosch",
       "bowl",
       0,
       0
@@ -255,19 +274,7 @@
       0
      ],
      [
-      "Duan Jansen",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Nqobani Mokoena",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lungi Ngidi",
       "bowl",
       0,
       0
@@ -275,24 +282,6 @@
      [
       "Anrich Nortje",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Lhuan-dre Pretorius",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "wk",
       0,
       0
      ],
@@ -305,26 +294,74 @@
     ],
     "Bangladesh": [
      [
+      "Tanzid Hasan",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Najmul Hossain Shanto",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Litton Das",
       "wk",
-      0,
+      1,
       1
      ],
      [
       "Towhid Hridoy",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Jaker Ali",
+      "Parvez Hossain Emon",
       "wk",
-      0,
+      1,
+      0
+     ],
+     [
+      "Yasir Ali",
+      "bat",
+      1,
       0
      ],
      [
       "Mehidy Hasan Miraz",
       "all",
+      1,
+      0
+     ],
+     [
+      "Tanvir Islam",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Shoriful Islam",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Taskin Ahmed",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Mustafizur Rahman",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Jaker Ali",
+      "wk",
       0,
       0
      ],
@@ -335,62 +372,14 @@
       0
      ],
      [
-      "Mustafizur Rahman",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Najmul Hossain Shanto",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "wk",
-      0,
-      0
-     ],
-     [
       "Rishad Hossain",
       "all",
       0,
       0
      ],
      [
-      "Shoriful Islam",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Khaled Ahmed",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Tanvir Islam",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Tanzid Hasan",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Taskin Ahmed",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Yasir Ali",
-      "bat",
       0,
       0
      ]
