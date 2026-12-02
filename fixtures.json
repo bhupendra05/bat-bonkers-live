@@ -1,17 +1,6 @@
 {
- "at": 1796122115143,
+ "at": 1796208372077,
  "list": [
-  {
-   "id": "espn-1528707",
-   "name": "Australia vs England, 2nd T20I",
-   "series": "England tour of Australia 2026/27 · 2nd T20I",
-   "fmt": "t20",
-   "a": "Australia",
-   "b": "England",
-   "start": 1795508100000,
-   "venue": "Carrara Oval",
-   "status": "Result"
-  },
   {
    "id": "espn-1539443",
    "name": "New Zealand vs India, 2nd Test",
@@ -43,145 +32,7 @@
    "b": "England",
    "start": 1795940100000,
    "venue": "Sydney Cricket Ground",
-   "status": "Result",
-   "sq": {
-    "Australia": [
-     [
-      "Mitchell Marsh",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Jake Fraser-McGurk",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sam Harper",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Nikhil Chaudhary",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tim David",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Lachlan Shaw",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jack Edwards",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Joel Davies",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Adam Zampa",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Riley Meredith",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Spencer Johnson",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "England": [
-     [
-      "Phil Salt",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Aneurin Donald",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Harry Brook",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Tom Banton",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jordan Cox",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "James Coles",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sam Curran",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Liam Dawson",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Jamie Overton",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Adil Rashid",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Henry Crocombe",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1525664",
@@ -192,17 +43,17 @@
    "b": "Bangladesh",
    "start": 1796112000000,
    "venue": "Buffalo Park, KuGumpo City",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "South Africa": [
      [
-      "Quinton de Kock",
-      "wk",
+      "Lhuan-dre Pretorius",
+      "bat",
       1,
       0
      ],
      [
-      "Lhuan-dre Pretorius",
+      "Quinton de Kock",
       "wk",
       1,
       0
@@ -214,8 +65,8 @@
       0
      ],
      [
-      "Tristan Stubbs",
-      "wk",
+      "Sinethemba Qeshile",
+      "bat",
       1,
       0
      ],
@@ -226,7 +77,7 @@
       0
      ],
      [
-      "Sinethemba Qeshile",
+      "Tristan Stubbs",
       "bat",
       1,
       0
@@ -260,36 +111,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Eathan Bosch",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Jordan Hermann",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Nqobani Mokoena",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Anrich Nortje",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Tiaan van Vuuren",
-      "all",
-      0,
-      0
      ]
     ],
     "Bangladesh": [
@@ -319,7 +140,7 @@
      ],
      [
       "Parvez Hossain Emon",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -336,7 +157,7 @@
       0
      ],
      [
-      "Tanvir Islam",
+      "Taskin Ahmed",
       "bowl",
       1,
       0
@@ -348,7 +169,7 @@
       0
      ],
      [
-      "Taskin Ahmed",
+      "Tanvir Islam",
       "bowl",
       1,
       0
@@ -357,30 +178,6 @@
       "Mustafizur Rahman",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Jaker Ali",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Mohammad Naim",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Rishad Hossain",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Khaled Ahmed",
-      "bowl",
-      0,
       0
      ]
     ]
@@ -395,31 +192,73 @@
    "b": "England",
    "start": 1796199300000,
    "venue": "Manuka Oval, Canberra",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "Australia": [
      [
+      "Mitchell Owen",
+      "all",
+      1,
+      0
+     ],
+     [
       "Mitchell Marsh",
       "bat",
-      0,
+      1,
       1
+     ],
+     [
+      "Sam Harper",
+      "wk",
+      1,
+      0
      ],
      [
       "Nikhil Chaudhary",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Tim David",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Lachlan Shaw",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Jack Edwards",
+      "all",
+      1,
       0
      ],
      [
       "Joel Davies",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Adam Zampa",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Spencer Johnson",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Riley Meredith",
+      "bowl",
+      1,
       0
      ],
      [
@@ -429,43 +268,7 @@
       0
      ],
      [
-      "Jack Edwards",
-      "all",
-      0,
-      0
-     ],
-     [
       "Jake Fraser-McGurk",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Sam Harper",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Spencer Johnson",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Riley Meredith",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Mitchell Owen",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Lachlan Shaw",
       "bat",
       0,
       0
@@ -481,15 +284,75 @@
       "bowl",
       0,
       0
-     ],
-     [
-      "Adam Zampa",
-      "bowl",
-      0,
-      0
      ]
     ],
     "England": [
+     [
+      "Phil Salt",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Aneurin Donald",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Tom Banton",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Thomas Rew",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Asa Tribe",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "James Coles",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Sam Curran",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Liam Dawson",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Jamie Overton",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Adil Rashid",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Henry Crocombe",
+      "bowl",
+      1,
+      0
+     ],
      [
       "Harry Brook",
       "bat",
@@ -497,32 +360,8 @@
       1
      ],
      [
-      "Tom Banton",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "James Coles",
-      "all",
-      0,
-      0
-     ],
-     [
       "Jordan Cox",
       "wk",
-      0,
-      0
-     ],
-     [
-      "Henry Crocombe",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Sam Curran",
-      "all",
       0,
       0
      ],
@@ -533,50 +372,8 @@
       0
      ],
      [
-      "Liam Dawson",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Aneurin Donald",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Eddie Jack",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Jamie Overton",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Adil Rashid",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Thomas Rew",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Phil Salt",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Asa Tribe",
-      "bat",
       0,
       0
      ],
@@ -1670,6 +1467,98 @@
       0,
       0
      ]
+    ],
+    "Bangladesh": [
+     [
+      "Litton Das",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Towhid Hridoy",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ariful Islam",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Mahedi Hasan",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Ripon Mondol",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mustafizur Rahman",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nasum Ahmed",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Parvez Hossain Emon",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Rishad Hossain",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Saif Hassan",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Shamim Hossain",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Shoriful Islam",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Tanzid Hasan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Taskin Ahmed",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Yasir Ali",
+      "bat",
+      0,
+      0
+     ]
     ]
    }
   },
@@ -1960,6 +1849,98 @@
       0,
       0
      ]
+    ],
+    "Bangladesh": [
+     [
+      "Litton Das",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Towhid Hridoy",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ariful Islam",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Mahedi Hasan",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Ripon Mondol",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mustafizur Rahman",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nasum Ahmed",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Parvez Hossain Emon",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Rishad Hossain",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Saif Hassan",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Shamim Hossain",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Shoriful Islam",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Tanzid Hasan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Taskin Ahmed",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Yasir Ali",
+      "bat",
+      0,
+      0
+     ]
     ]
    }
   },
@@ -2067,6 +2048,98 @@
      [
       "Prenelan Subrayen",
       "all",
+      0,
+      0
+     ]
+    ],
+    "Bangladesh": [
+     [
+      "Litton Das",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Towhid Hridoy",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ariful Islam",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Mahedi Hasan",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Ripon Mondol",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mustafizur Rahman",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nasum Ahmed",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Parvez Hossain Emon",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Rishad Hossain",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Saif Hassan",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Shamim Hossain",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Shoriful Islam",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Tanzid Hasan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Taskin Ahmed",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Yasir Ali",
+      "bat",
       0,
       0
      ]
