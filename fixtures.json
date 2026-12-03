@@ -1,5 +1,5 @@
 {
- "at": 1796208372077,
+ "at": 1796310011344,
  "list": [
   {
    "id": "espn-1539443",
@@ -192,7 +192,7 @@
    "b": "England",
    "start": 1796199300000,
    "venue": "Manuka Oval, Canberra",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "Australia": [
      [
@@ -260,36 +260,12 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Ben Dwarshuis",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Jake Fraser-McGurk",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Billy Stanlake",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Henry Thornton",
-      "bowl",
-      0,
-      0
      ]
     ],
     "England": [
      [
       "Phil Salt",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -301,9 +277,9 @@
      ],
      [
       "Tom Banton",
-      "wk",
+      "bat",
       1,
-      0
+      1
      ],
      [
       "Thomas Rew",
@@ -352,36 +328,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Harry Brook",
-      "bat",
-      0,
-      1
-     ],
-     [
-      "Jordan Cox",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Scott Currie",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Eddie Jack",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Luke Wood",
-      "bowl",
-      0,
-      0
      ]
     ]
    }
@@ -403,12 +349,6 @@
       "all",
       0,
       1
-     ],
-     [
-      "Tim Short",
-      "bat",
-      0,
-      0
      ],
      [
       "Jan Balt",
@@ -455,6 +395,12 @@
      [
       "Bernard Scholtz",
       "bowl",
+      0,
+      0
+     ],
+     [
+      "Tim Short",
+      "bat",
       0,
       0
      ],
@@ -865,8 +811,8 @@
       0
      ],
      [
-      "Lakita Rajbanshi",
-      "bat",
+      "Lalit Rajbanshi",
+      "bowl",
       0,
       0
      ],
@@ -1673,12 +1619,6 @@
       1
      ],
      [
-      "Tim Short",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Jan Balt",
       "bat",
       0,
@@ -1723,6 +1663,12 @@
      [
       "Bernard Scholtz",
       "bowl",
+      0,
+      0
+     ],
+     [
+      "Tim Short",
+      "bat",
       0,
       0
      ],
@@ -1953,7 +1899,101 @@
    "b": "Sri Lanka",
    "start": 1797150600000,
    "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Sri Lanka": [
+     [
+      "Kusal Mendis",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Dushmantha Chameera",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Asitha Fernando",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Avishka Fernando",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Wanindu Hasaranga",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dilshan Madushanka",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Maheesh Theekshana",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1525669",
@@ -2231,8 +2271,8 @@
       0
      ],
      [
-      "Lakita Rajbanshi",
-      "bat",
+      "Lalit Rajbanshi",
+      "bowl",
       0,
       0
      ],
@@ -2352,7 +2392,101 @@
    "b": "Sri Lanka",
    "start": 1797409800000,
    "venue": "M.Chinnaswamy Stadium, Bengaluru",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Sri Lanka": [
+     [
+      "Kusal Mendis",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Dushmantha Chameera",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Asitha Fernando",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Avishka Fernando",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Wanindu Hasaranga",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dilshan Madushanka",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Maheesh Theekshana",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1528712",
@@ -2735,8 +2869,8 @@
       0
      ],
      [
-      "Lakita Rajbanshi",
-      "bat",
+      "Lalit Rajbanshi",
+      "bowl",
       0,
       0
      ],
@@ -2759,12 +2893,6 @@
       "all",
       0,
       1
-     ],
-     [
-      "Tim Short",
-      "bat",
-      0,
-      0
      ],
      [
       "Jan Balt",
@@ -2811,6 +2939,12 @@
      [
       "Bernard Scholtz",
       "bowl",
+      0,
+      0
+     ],
+     [
+      "Tim Short",
+      "bat",
       0,
       0
      ],
@@ -3058,7 +3192,101 @@
    "b": "Sri Lanka",
    "start": 1797946200000,
    "venue": "Niranjan Shah Stadium, Rajkot",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Sri Lanka": [
+     [
+      "Kusal Mendis",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Dushmantha Chameera",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Binura Fernando",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Lahiru Udara",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Tharindu Ratnayake",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Sineth Jayawardena",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Maheesh Theekshana",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nuwan Thushara",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Vijayakanth Viyaskanth",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Chamindu Wickramasinghe",
+      "all",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1529239",
@@ -3069,7 +3297,101 @@
    "b": "Sri Lanka",
    "start": 1798119000000,
    "venue": "Barabati Stadium, Cuttack",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Sri Lanka": [
+     [
+      "Kusal Mendis",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Dushmantha Chameera",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Binura Fernando",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Lahiru Udara",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Tharindu Ratnayake",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Sineth Jayawardena",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Maheesh Theekshana",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nuwan Thushara",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Vijayakanth Viyaskanth",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Chamindu Wickramasinghe",
+      "all",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1528713",
