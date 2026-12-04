@@ -1,5 +1,5 @@
 {
- "at": 1796310011344,
+ "at": 1796374540255,
  "list": [
   {
    "id": "espn-1539443",
@@ -43,145 +43,7 @@
    "b": "Bangladesh",
    "start": 1796112000000,
    "venue": "Buffalo Park, KuGumpo City",
-   "status": "Result",
-   "sq": {
-    "South Africa": [
-     [
-      "Lhuan-dre Pretorius",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Quinton de Kock",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Tony de Zorzi",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Dewald Brevis",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Corbin Bosch",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Duan Jansen",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Keshav Maharaj",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Lungi Ngidi",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Bjorn Fortuin",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Bangladesh": [
-     [
-      "Tanzid Hasan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Najmul Hossain Shanto",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Litton Das",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Towhid Hridoy",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Yasir Ali",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Mehidy Hasan Miraz",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Taskin Ahmed",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Shoriful Islam",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Tanvir Islam",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Mustafizur Rahman",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1528710",
@@ -341,47 +203,77 @@
    "b": "Uganda",
    "start": 1796355000000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "Namibia": [
      [
-      "Gerhard Erasmus",
-      "all",
-      0,
-      1
-     ],
-     [
-      "Jan Balt",
+      "Michael van Lingen",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Jack Brassell",
-      "bowl",
-      0,
+      "Louren Steenkamp",
+      "bat",
+      1,
       0
      ],
      [
       "Jan Frylinck",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Gerhard Erasmus",
+      "all",
+      1,
+      1
+     ],
+     [
+      "Malan Kruger",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "JJ Smit",
+      "all",
+      1,
       0
      ],
      [
       "Zane Green",
       "wk",
-      0,
+      1,
+      0
+     ],
+     [
+      "Tim Short",
+      "bat",
+      1,
       0
      ],
      [
       "Max Heingo",
       "bowl",
-      0,
+      1,
       0
      ],
      [
-      "Malan Kruger",
+      "Bernard Scholtz",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Jack Brassell",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Jan Balt",
       "bat",
       0,
       0
@@ -393,76 +285,82 @@
       0
      ],
      [
-      "Bernard Scholtz",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Tim Short",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "JJ Smit",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Louren Steenkamp",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Ruben Trumpelmann",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Michael van Lingen",
-      "bat",
       0,
       0
      ]
     ],
     "Uganda": [
      [
-      "Riazat Ali Shah",
-      "all",
-      0,
-      1
-     ],
-     [
-      "Joseph Baguma",
+      "Robinson Obuya",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Bilal Hassan",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Cosmas Kyewuta",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Juma Miyagi",
-      "bowl",
-      0,
+      "Raghav Dhawan",
+      "bat",
+      1,
       0
      ],
      [
       "Charles Musemez",
       "bat",
+      1,
+      0
+     ],
+     [
+      "Olipa Gerald",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Sumeet Verma",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Juma Miyagi",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Joseph Baguma",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Bilal Hassan",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Dinesh Nakrani",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Riazat Ali Shah",
+      "all",
+      1,
+      1
+     ],
+     [
+      "Alpesh Ramjani",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Cosmas Kyewuta",
+      "bowl",
       0,
       0
      ],
@@ -473,44 +371,8 @@
       0
      ],
      [
-      "Dinesh Nakrani",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Robinson Obuya",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Olipa Gerald",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Sarvesh Patil",
       "bat",
-      0,
-      0
-     ],
-     [
-      "Raghav Dhawan",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Alpesh Ramjani",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Sumeet Verma",
-      "all",
       0,
       0
      ],
@@ -2984,7 +2846,101 @@
    "b": "Sri Lanka",
    "start": 1797669000000,
    "venue": "Narendra Modi Stadium, Motera, Ahmedabad",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Sri Lanka": [
+     [
+      "Kusal Mendis",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Dushmantha Chameera",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Asitha Fernando",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Avishka Fernando",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Wanindu Hasaranga",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dilshan Madushanka",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Maheesh Theekshana",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1561127",
@@ -3427,14 +3383,15 @@
    "status": "Scheduled"
   },
   {
-   "id": "cur-SouthAfrica-England-20270103",
+   "id": "espn-1525673",
    "name": "South Africa vs England, 3rd Test",
-   "series": "England tour of South Africa 2026-27 · 3rd Test",
+   "series": "England tour of South Africa 2026/27 · 3rd Test",
    "fmt": "test",
    "a": "South Africa",
    "b": "England",
    "start": 1798965000000,
-   "venue": "Newlands, Cape Town"
+   "venue": "Newlands, Cape Town",
+   "status": "Scheduled"
   },
   {
    "id": "cur-Australia-NewZealand-20270104",
