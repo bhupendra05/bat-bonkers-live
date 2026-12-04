@@ -1,5 +1,5 @@
 {
- "at": 1796374540255,
+ "at": 1796410794653,
  "list": [
   {
    "id": "espn-1539443",
@@ -203,7 +203,7 @@
    "b": "Uganda",
    "start": 1796355000000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "Namibia": [
      [
@@ -271,24 +271,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Jan Balt",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Willem Myburgh",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Ruben Trumpelmann",
-      "bowl",
-      0,
-      0
      ]
     ],
     "Uganda": [
@@ -306,7 +288,7 @@
      ],
      [
       "Charles Musemez",
-      "bat",
+      "wk",
       1,
       0
      ],
@@ -323,8 +305,20 @@
       0
      ],
      [
-      "Juma Miyagi",
-      "bowl",
+      "Riazat Ali Shah",
+      "all",
+      1,
+      1
+     ],
+     [
+      "Dinesh Nakrani",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Alpesh Ramjani",
+      "all",
       1,
       0
      ],
@@ -341,45 +335,9 @@
       0
      ],
      [
-      "Dinesh Nakrani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Riazat Ali Shah",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Alpesh Ramjani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Cosmas Kyewuta",
+      "Juma Miyagi",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Matthew Musinguzi",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Sarvesh Patil",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kenneth Waiswa",
-      "all",
-      0,
+      1,
       0
      ]
     ]
@@ -394,19 +352,73 @@
    "b": "Bangladesh",
    "start": 1796383800000,
    "venue": "St George's Park, Gqeberha",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "South Africa": [
      [
-      "Keshav Maharaj",
-      "bowl",
-      0,
-      1
+      "Jordan Hermann",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Quinton de Kock",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Sinethemba Qeshile",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Dewald Brevis",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Lhuan-dre Pretorius",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Tristan Stubbs",
+      "wk",
+      1,
+      0
      ],
      [
       "Corbin Bosch",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Nqobani Mokoena",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Bjorn Fortuin",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Keshav Maharaj",
+      "bowl",
+      1,
+      1
+     ],
+     [
+      "Anrich Nortje",
+      "bowl",
+      1,
       0
      ],
      [
@@ -416,31 +428,7 @@
       0
      ],
      [
-      "Dewald Brevis",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Quinton de Kock",
-      "wk",
-      0,
-      0
-     ],
-     [
       "Tony de Zorzi",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Bjorn Fortuin",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Jordan Hermann",
       "bat",
       0,
       0
@@ -452,38 +440,8 @@
       0
      ],
      [
-      "Nqobani Mokoena",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Lungi Ngidi",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Anrich Nortje",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lhuan-dre Pretorius",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "wk",
       0,
       0
      ],
@@ -496,26 +454,74 @@
     ],
     "Bangladesh": [
      [
+      "Tanzid Hasan",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Najmul Hossain Shanto",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Litton Das",
       "wk",
-      0,
+      1,
       1
      ],
      [
       "Towhid Hridoy",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Jaker Ali",
+      "Parvez Hossain Emon",
       "wk",
-      0,
+      1,
+      0
+     ],
+     [
+      "Yasir Ali",
+      "bat",
+      1,
       0
      ],
      [
       "Mehidy Hasan Miraz",
       "all",
+      1,
+      0
+     ],
+     [
+      "Tanvir Islam",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Shoriful Islam",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Khaled Ahmed",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Mustafizur Rahman",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Jaker Ali",
+      "wk",
       0,
       0
      ],
@@ -526,62 +532,14 @@
       0
      ],
      [
-      "Mustafizur Rahman",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Najmul Hossain Shanto",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "wk",
-      0,
-      0
-     ],
-     [
       "Rishad Hossain",
       "all",
       0,
       0
      ],
      [
-      "Shoriful Islam",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Khaled Ahmed",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Tanvir Islam",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Tanzid Hasan",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Taskin Ahmed",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Yasir Ali",
-      "bat",
       0,
       0
      ]
@@ -1763,6 +1721,98 @@
    "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
    "status": "Scheduled",
    "sq": {
+    "India": [
+     [
+      "Shubman Gill",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "KL Rahul",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Arshdeep Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jasprit Bumrah",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ruturaj Gaikwad",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Gurnoor Brar",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ishan Kishan",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Shreyas Iyer",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ravindra Jadeja",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Virat Kohli",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Kuldeep Yadav",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mohammed Siraj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nitish Kumar Reddy",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Rohit Sharma",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Washington Sundar",
+      "all",
+      0,
+      0
+     ]
+    ],
     "Sri Lanka": [
      [
       "Kusal Mendis",
@@ -2256,6 +2306,98 @@
    "venue": "M.Chinnaswamy Stadium, Bengaluru",
    "status": "Scheduled",
    "sq": {
+    "India": [
+     [
+      "Shubman Gill",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "KL Rahul",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Arshdeep Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jasprit Bumrah",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ruturaj Gaikwad",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Gurnoor Brar",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ishan Kishan",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Shreyas Iyer",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ravindra Jadeja",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Virat Kohli",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Kuldeep Yadav",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mohammed Siraj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nitish Kumar Reddy",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Rohit Sharma",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Washington Sundar",
+      "all",
+      0,
+      0
+     ]
+    ],
     "Sri Lanka": [
      [
       "Kusal Mendis",
@@ -2552,6 +2694,104 @@
    "venue": "The Wanderers Stadium, Johannesburg",
    "status": "Scheduled",
    "sq": {
+    "South Africa": [
+     [
+      "Temba Bavuma",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Marques Ackerman",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "David Bedingham",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Corbin Bosch",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Tony de Zorzi",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Simon Harmer",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Marco Jansen",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Keshav Maharaj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Aiden Markram",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Wiaan Mulder",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Lungi Ngidi",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Anrich Nortje",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Lhuan-dre Pretorius",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Kagiso Rabada",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ryan Rickelton",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Zubayr Hamza",
+      "bat",
+      0,
+      0
+     ]
+    ],
     "England": [
      [
       "Joe Root",
@@ -2848,6 +3088,98 @@
    "venue": "Narendra Modi Stadium, Motera, Ahmedabad",
    "status": "Scheduled",
    "sq": {
+    "India": [
+     [
+      "Shubman Gill",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "KL Rahul",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Arshdeep Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jasprit Bumrah",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ruturaj Gaikwad",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Gurnoor Brar",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ishan Kishan",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Shreyas Iyer",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ravindra Jadeja",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Virat Kohli",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Kuldeep Yadav",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mohammed Siraj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nitish Kumar Reddy",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Rohit Sharma",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Washington Sundar",
+      "all",
+      0,
+      0
+     ]
+    ],
     "Sri Lanka": [
      [
       "Kusal Mendis",
@@ -3150,6 +3482,98 @@
    "venue": "Niranjan Shah Stadium, Rajkot",
    "status": "Scheduled",
    "sq": {
+    "India": [
+     [
+      "Shreyas Iyer",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Tilak Varma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Abhishek Sharma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Arshdeep Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Shivam Dube",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Gurnoor Brar",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ishan Kishan",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Mohammed Siraj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Naman Dhir",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Axar Patel",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Prabhsimran Singh",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Prince Yadav",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Shahbaz Ahmed",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Vaibhav Sooryavanshi",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Varun Chakravarthy",
+      "bowl",
+      0,
+      0
+     ]
+    ],
     "Sri Lanka": [
      [
       "Kusal Mendis",
@@ -3255,6 +3679,98 @@
    "venue": "Barabati Stadium, Cuttack",
    "status": "Scheduled",
    "sq": {
+    "India": [
+     [
+      "Shreyas Iyer",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Tilak Varma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Abhishek Sharma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Arshdeep Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Shivam Dube",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Gurnoor Brar",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ishan Kishan",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Mohammed Siraj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Naman Dhir",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Axar Patel",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Prabhsimran Singh",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Prince Yadav",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Shahbaz Ahmed",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Vaibhav Sooryavanshi",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Varun Chakravarthy",
+      "bowl",
+      0,
+      0
+     ]
+    ],
     "Sri Lanka": [
      [
       "Kusal Mendis",
