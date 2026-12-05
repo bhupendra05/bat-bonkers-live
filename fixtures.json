@@ -1,16 +1,6 @@
 {
- "at": 1796437492178,
+ "at": 1796476476752,
  "list": [
-  {
-   "id": "cur-Australia-England-20261127",
-   "name": "Australia vs England, 3rd T20I",
-   "series": "England tour of Australia 2026 · 3rd T20I",
-   "fmt": "t20",
-   "a": "Australia",
-   "b": "England",
-   "start": 1795767300000,
-   "venue": "The Gabba, Brisbane"
-  },
   {
    "id": "espn-1528709",
    "name": "Australia vs England, 4th T20I",
@@ -42,145 +32,7 @@
    "b": "England",
    "start": 1796199300000,
    "venue": "Manuka Oval, Canberra",
-   "status": "Result",
-   "sq": {
-    "Australia": [
-     [
-      "Mitchell Owen",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Mitchell Marsh",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Sam Harper",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Nikhil Chaudhary",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tim David",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Lachlan Shaw",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jack Edwards",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Joel Davies",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Adam Zampa",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Spencer Johnson",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Riley Meredith",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "England": [
-     [
-      "Phil Salt",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Aneurin Donald",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Tom Banton",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Thomas Rew",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Asa Tribe",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "James Coles",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sam Curran",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Liam Dawson",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Jamie Overton",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Adil Rashid",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Henry Crocombe",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1561101",
@@ -189,7 +41,7 @@
    "fmt": "odi",
    "a": "Namibia",
    "b": "Uganda",
-   "start": 1796355000000,
+   "start": 1796354100000,
    "venue": "Mulpani Cricket Ground",
    "status": "Result",
    "sq": {
@@ -487,191 +339,191 @@
    "fmt": "odi",
    "a": "Nepal",
    "b": "Uganda",
-   "start": 1796527800000,
+   "start": 1796526900000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
    "status": "Scheduled",
    "sq": {
     "Nepal": [
      [
-      "Sandeep Lamichhane",
-      "bowl",
-      0,
-      1
-     ],
-     [
       "Aasif Sheikh",
       "wk",
-      0,
+      1,
       0
      ],
      [
       "Abhishesh Gautam",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Dipendra Singh Airee",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Basir Ahamad",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Kushal Bhurtel",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Gulsan Jha",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Karan KC",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Dev Khanal",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Arjun Kumal",
       "bat",
-      0,
+      1,
       0
+     ],
+     [
+      "Sandeep Lamichhane",
+      "bowl",
+      1,
+      1
      ],
      [
       "Ishan Pandey",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Rohit Paudel",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Lalit Rajbanshi",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Rashid Khan",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Nandan Yadav",
       "bowl",
-      0,
+      1,
       0
      ]
     ],
     "Uganda": [
      [
-      "Riazat Ali Shah",
-      "all",
-      0,
-      1
-     ],
-     [
       "Joseph Baguma",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Bilal Hassan",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Cosmas Kyewuta",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Juma Miyagi",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Charles Musemez",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Matthew Musinguzi",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Dinesh Nakrani",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Robinson Obuya",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Olipa Gerald",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Sarvesh Patil",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Raghav Dhawan",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Alpesh Ramjani",
       "all",
-      0,
+      1,
       0
+     ],
+     [
+      "Riazat Ali Shah",
+      "all",
+      1,
+      1
      ],
      [
       "Sumeet Verma",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Kenneth Waiswa",
       "all",
-      0,
+      1,
       0
      ]
     ]
@@ -1269,7 +1121,7 @@
    "fmt": "odi",
    "a": "Canada",
    "b": "Namibia",
-   "start": 1797046200000,
+   "start": 1797045300000,
    "venue": "Mulpani Cricket Ground",
    "status": "Scheduled",
    "sq": {
@@ -2039,7 +1891,7 @@
    "fmt": "odi",
    "a": "Nepal",
    "b": "Canada",
-   "start": 1797219000000,
+   "start": 1797218100000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
    "status": "Scheduled",
    "sq": {
@@ -2240,6 +2092,98 @@
    "venue": "M.Chinnaswamy Stadium, Bengaluru",
    "status": "Scheduled",
    "sq": {
+    "India": [
+     [
+      "Shubman Gill",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "KL Rahul",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Arshdeep Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jasprit Bumrah",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ruturaj Gaikwad",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Gurnoor Brar",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ishan Kishan",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Shreyas Iyer",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ravindra Jadeja",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Virat Kohli",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Kuldeep Yadav",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mohammed Siraj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nitish Kumar Reddy",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Rohit Sharma",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Washington Sundar",
+      "all",
+      0,
+      0
+     ]
+    ],
     "Sri Lanka": [
      [
       "Kusal Mendis",
@@ -2735,7 +2679,7 @@
    "fmt": "odi",
    "a": "Nepal",
    "b": "Namibia",
-   "start": 1797564600000,
+   "start": 1797563700000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
    "status": "Scheduled",
    "sq": {
@@ -3123,7 +3067,7 @@
    "fmt": "odi",
    "a": "Canada",
    "b": "Uganda",
-   "start": 1797823800000,
+   "start": 1797822900000,
    "venue": "Mulpani Cricket Ground",
    "status": "Scheduled",
    "sq": {
@@ -3907,7 +3851,199 @@
    "b": "England",
    "start": 1798272000000,
    "venue": "SuperSport Park, Centurion",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "South Africa": [
+     [
+      "Temba Bavuma",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Marques Ackerman",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "David Bedingham",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Corbin Bosch",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Tony de Zorzi",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Simon Harmer",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Marco Jansen",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Keshav Maharaj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Aiden Markram",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Wiaan Mulder",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Lungi Ngidi",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Anrich Nortje",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Lhuan-dre Pretorius",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Kagiso Rabada",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ryan Rickelton",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Zubayr Hamza",
+      "bat",
+      0,
+      0
+     ]
+    ],
+    "England": [
+     [
+      "Joe Root",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Jofra Archer",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Gus Atkinson",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Sonny Baker",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Harry Brook",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Sam Cook",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jordan Cox",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Ben Duckett",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Emilio Gay",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Dan Lawrence",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ben McKinney",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Liam Patterson-White",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Ollie Robinson",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jamie Smith",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Josh Tongue",
+      "bowl",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1529240",
