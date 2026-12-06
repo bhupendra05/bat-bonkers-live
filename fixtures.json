@@ -1,5 +1,5 @@
 {
- "at": 1796526715710,
+ "at": 1796563215221,
  "list": [
   {
    "id": "espn-1528709",
@@ -341,11 +341,17 @@
    "b": "Uganda",
    "start": 1796526900000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Scheduled",
+   "status": "Result",
    "sq": {
     "Nepal": [
      [
       "Arjun Kumal",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Kushal Bhurtel",
       "bat",
       1,
       0
@@ -357,6 +363,12 @@
       0
      ],
      [
+      "Rohit Paudel",
+      "all",
+      1,
+      0
+     ],
+     [
       "Rashid Khan",
       "all",
       1,
@@ -364,18 +376,6 @@
      ],
      [
       "Basir Ahamad",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Rohit Paudel",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Kushal Bhurtel",
       "bat",
       1,
       0
@@ -393,43 +393,19 @@
       0
      ],
      [
-      "Sandeep Lamichhane",
-      "bowl",
-      1,
-      1
-     ],
-     [
       "Abhishesh Gautam",
       "bowl",
       1,
       0
      ],
      [
-      "Lalit Rajbanshi",
+      "Sandeep Lamichhane",
       "bowl",
       1,
-      0
+      1
      ],
      [
-      "Dipendra Singh Airee",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dev Khanal",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Ishan Pandey",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nandan Yadav",
+      "Lalit Rajbanshi",
       "bowl",
       1,
       0
@@ -437,19 +413,13 @@
     ],
     "Uganda": [
      [
-      "Kenneth Waiswa",
-      "all",
+      "Charles Musemez",
+      "wk",
       1,
       0
      ],
      [
       "Raghav Dhawan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Charles Musemez",
       "bat",
       1,
       0
@@ -461,7 +431,19 @@
       0
      ],
      [
+      "Alpesh Ramjani",
+      "all",
+      1,
+      0
+     ],
+     [
       "Sumeet Verma",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Dinesh Nakrani",
       "all",
       1,
       0
@@ -473,13 +455,7 @@
       1
      ],
      [
-      "Dinesh Nakrani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Alpesh Ramjani",
+      "Kenneth Waiswa",
       "all",
       1,
       0
@@ -491,38 +467,14 @@
       0
      ],
      [
-      "Bilal Hassan",
-      "bowl",
-      1,
-      0
-     ],
-     [
       "Juma Miyagi",
       "bowl",
       1,
       0
      ],
      [
-      "Cosmas Kyewuta",
+      "Bilal Hassan",
       "bowl",
-      1,
-      0
-     ],
-     [
-      "Robinson Obuya",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Matthew Musinguzi",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sarvesh Patil",
-      "bat",
       1,
       0
      ]
@@ -720,12 +672,6 @@
      [
       "Taskin Ahmed",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Yasir Ali",
-      "bat",
       0,
       0
      ]
