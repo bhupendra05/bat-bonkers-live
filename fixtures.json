@@ -1,5 +1,5 @@
 {
- "at": 1796507558663,
+ "at": 1796526715710,
  "list": [
   {
    "id": "espn-1528709",
@@ -345,19 +345,19 @@
    "sq": {
     "Nepal": [
      [
+      "Arjun Kumal",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Aasif Sheikh",
       "wk",
       1,
       0
      ],
      [
-      "Abhishesh Gautam",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dipendra Singh Airee",
+      "Rashid Khan",
       "all",
       1,
       0
@@ -365,6 +365,12 @@
      [
       "Basir Ahamad",
       "bat",
+      1,
+      0
+     ],
+     [
+      "Rohit Paudel",
+      "all",
       1,
       0
      ],
@@ -387,32 +393,14 @@
       0
      ],
      [
-      "Dev Khanal",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Arjun Kumal",
-      "bat",
-      1,
-      0
-     ],
-     [
       "Sandeep Lamichhane",
       "bowl",
       1,
       1
      ],
      [
-      "Ishan Pandey",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Rohit Paudel",
-      "all",
+      "Abhishesh Gautam",
+      "bowl",
       1,
       0
      ],
@@ -423,7 +411,19 @@
       0
      ],
      [
-      "Rashid Khan",
+      "Dipendra Singh Airee",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Dev Khanal",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Ishan Pandey",
       "all",
       1,
       0
@@ -437,6 +437,54 @@
     ],
     "Uganda": [
      [
+      "Kenneth Waiswa",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Raghav Dhawan",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Charles Musemez",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Olipa Gerald",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Sumeet Verma",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Riazat Ali Shah",
+      "all",
+      1,
+      1
+     ],
+     [
+      "Dinesh Nakrani",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Alpesh Ramjani",
+      "all",
+      1,
+      0
+     ],
+     [
       "Joseph Baguma",
       "bat",
       1,
@@ -449,19 +497,19 @@
       0
      ],
      [
-      "Cosmas Kyewuta",
-      "bowl",
-      1,
-      0
-     ],
-     [
       "Juma Miyagi",
       "bowl",
       1,
       0
      ],
      [
-      "Charles Musemez",
+      "Cosmas Kyewuta",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Robinson Obuya",
       "bat",
       1,
       0
@@ -473,56 +521,8 @@
       0
      ],
      [
-      "Dinesh Nakrani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Robinson Obuya",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Olipa Gerald",
-      "bat",
-      1,
-      0
-     ],
-     [
       "Sarvesh Patil",
       "bat",
-      1,
-      0
-     ],
-     [
-      "Raghav Dhawan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Alpesh Ramjani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Riazat Ali Shah",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Sumeet Verma",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Kenneth Waiswa",
-      "all",
       1,
       0
      ]
