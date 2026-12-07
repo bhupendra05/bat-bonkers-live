@@ -1,16 +1,6 @@
 {
- "at": 1796613838695,
+ "at": 1796655981718,
  "list": [
-  {
-   "id": "cur-Australia-England-20261129",
-   "name": "Australia vs England, 4th T20I",
-   "series": "England tour of Australia 2026 · 4th T20I",
-   "fmt": "t20",
-   "a": "Australia",
-   "b": "England",
-   "start": 1795940100000,
-   "venue": "Sydney Cricket Ground, Sydney"
-  },
   {
    "id": "espn-1525664",
    "name": "South Africa vs Bangladesh, 1st ODI",
@@ -53,145 +43,7 @@
    "b": "Bangladesh",
    "start": 1796383800000,
    "venue": "St George's Park, Gqeberha",
-   "status": "Result",
-   "sq": {
-    "South Africa": [
-     [
-      "Jordan Hermann",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Quinton de Kock",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Dewald Brevis",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Lhuan-dre Pretorius",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Corbin Bosch",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nqobani Mokoena",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Bjorn Fortuin",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Keshav Maharaj",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Anrich Nortje",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Bangladesh": [
-     [
-      "Tanzid Hasan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Najmul Hossain Shanto",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Litton Das",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Towhid Hridoy",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Yasir Ali",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Mehidy Hasan Miraz",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tanvir Islam",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Khaled Ahmed",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Mustafizur Rahman",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Shoriful Islam",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1561104",
@@ -351,14 +203,74 @@
    "b": "Bangladesh",
    "start": 1796643000000,
    "venue": "Newlands, Cape Town",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "South Africa": [
      [
+      "Jordan Hermann",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Quinton de Kock",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Tony de Zorzi",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Sinethemba Qeshile",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Dewald Brevis",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Tristan Stubbs",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Duan Jansen",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Tiaan van Vuuren",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Bjorn Fortuin",
+      "bowl",
+      1,
+      0
+     ],
+     [
       "Keshav Maharaj",
       "bowl",
-      0,
+      1,
       1
+     ],
+     [
+      "Lungi Ngidi",
+      "bowl",
+      1,
+      0
      ],
      [
       "Corbin Bosch",
@@ -373,49 +285,7 @@
       0
      ],
      [
-      "Dewald Brevis",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Quinton de Kock",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Tony de Zorzi",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Bjorn Fortuin",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Jordan Hermann",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Duan Jansen",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Nqobani Mokoena",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lungi Ngidi",
       "bowl",
       0,
       0
@@ -431,78 +301,78 @@
       "wk",
       0,
       0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Tiaan van Vuuren",
-      "all",
-      0,
-      0
      ]
     ],
     "Bangladesh": [
      [
-      "Litton Das",
-      "wk",
-      0,
-      1
-     ],
-     [
-      "Towhid Hridoy",
+      "Najmul Hossain Shanto",
       "bat",
-      0,
-      0
-     ],
-     [
-      "Jaker Ali",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Mehidy Hasan Miraz",
-      "all",
-      0,
+      1,
       0
      ],
      [
       "Mohammad Naim",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Ripon Mondol",
-      "bowl",
-      0,
-      0
+      "Litton Das",
+      "wk",
+      1,
+      1
      ],
      [
-      "Mustafizur Rahman",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Najmul Hossain Shanto",
+      "Towhid Hridoy",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Parvez Hossain Emon",
       "wk",
+      1,
+      0
+     ],
+     [
+      "Jaker Ali",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Mehidy Hasan Miraz",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Taskin Ahmed",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Khaled Ahmed",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Tanvir Islam",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Ripon Mondol",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Mustafizur Rahman",
+      "bowl",
       0,
       0
      ],
@@ -513,26 +383,8 @@
       0
      ],
      [
-      "Khaled Ahmed",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Tanvir Islam",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Tanzid Hasan",
       "bat",
-      0,
-      0
-     ],
-     [
-      "Taskin Ahmed",
-      "bowl",
       0,
       0
      ]
@@ -626,6 +478,12 @@
      [
       "Mitchell Starc",
       "bowl",
+      0,
+      0
+     ],
+     [
+      "Jake Weatherald",
+      "bat",
       0,
       0
      ]
@@ -2174,6 +2032,12 @@
       "bowl",
       0,
       0
+     ],
+     [
+      "Jake Weatherald",
+      "bat",
+      0,
+      0
      ]
     ],
     "New Zealand": [
@@ -3539,6 +3403,12 @@
      [
       "Mitchell Starc",
       "bowl",
+      0,
+      0
+     ],
+     [
+      "Jake Weatherald",
+      "bat",
       0,
       0
      ]
