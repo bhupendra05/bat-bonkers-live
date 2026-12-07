@@ -1,16 +1,15 @@
 {
- "at": 1796593708587,
+ "at": 1796613838695,
  "list": [
   {
-   "id": "espn-1528709",
+   "id": "cur-Australia-England-20261129",
    "name": "Australia vs England, 4th T20I",
-   "series": "England tour of Australia 2026/27 · 4th T20I",
+   "series": "England tour of Australia 2026 · 4th T20I",
    "fmt": "t20",
    "a": "Australia",
    "b": "England",
    "start": 1795940100000,
-   "venue": "Sydney Cricket Ground",
-   "status": "Result"
+   "venue": "Sydney Cricket Ground, Sydney"
   },
   {
    "id": "espn-1525664",
@@ -43,145 +42,7 @@
    "b": "Uganda",
    "start": 1796354100000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Result",
-   "sq": {
-    "Namibia": [
-     [
-      "Michael van Lingen",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Louren Steenkamp",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jan Frylinck",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Gerhard Erasmus",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Malan Kruger",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "JJ Smit",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Zane Green",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Tim Short",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Max Heingo",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Bernard Scholtz",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Jack Brassell",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Uganda": [
-     [
-      "Robinson Obuya",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Raghav Dhawan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Charles Musemez",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Olipa Gerald",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sumeet Verma",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Riazat Ali Shah",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Dinesh Nakrani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Alpesh Ramjani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Joseph Baguma",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Bilal Hassan",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Juma Miyagi",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1525665",
@@ -622,6 +483,12 @@
       0
      ],
      [
+      "Ripon Mondol",
+      "bowl",
+      0,
+      0
+     ],
+     [
       "Mustafizur Rahman",
       "bowl",
       0,
@@ -642,12 +509,6 @@
      [
       "Rishad Hossain",
       "all",
-      0,
-      0
-     ],
-     [
-      "Shoriful Islam",
-      "bowl",
       0,
       0
      ],
