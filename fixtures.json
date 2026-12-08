@@ -1,5 +1,5 @@
 {
- "at": 1796655981718,
+ "at": 1796705932726,
  "list": [
   {
    "id": "espn-1525664",
@@ -203,23 +203,11 @@
    "b": "Bangladesh",
    "start": 1796643000000,
    "venue": "Newlands, Cape Town",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "South Africa": [
      [
       "Jordan Hermann",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Quinton de Kock",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Tony de Zorzi",
       "bat",
       1,
       0
@@ -231,14 +219,26 @@
       0
      ],
      [
+      "Tony de Zorzi",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Dewald Brevis",
       "bat",
       1,
       0
      ],
      [
+      "Bjorn Fortuin",
+      "bowl",
+      1,
+      0
+     ],
+     [
       "Tristan Stubbs",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -255,51 +255,21 @@
       0
      ],
      [
-      "Bjorn Fortuin",
-      "bowl",
-      1,
-      0
-     ],
-     [
       "Keshav Maharaj",
       "bowl",
       1,
       1
      ],
      [
-      "Lungi Ngidi",
-      "bowl",
+      "Quinton de Kock",
+      "wk",
       1,
       0
      ],
      [
-      "Corbin Bosch",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Eathan Bosch",
+      "Lungi Ngidi",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Nqobani Mokoena",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Anrich Nortje",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lhuan-dre Pretorius",
-      "wk",
-      0,
+      1,
       0
      ]
     ],
@@ -330,13 +300,13 @@
      ],
      [
       "Parvez Hossain Emon",
-      "wk",
+      "bat",
       1,
       0
      ],
      [
       "Jaker Ali",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -368,24 +338,6 @@
       "Ripon Mondol",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Mustafizur Rahman",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Rishad Hossain",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Tanzid Hasan",
-      "bat",
-      0,
       0
      ]
     ]
