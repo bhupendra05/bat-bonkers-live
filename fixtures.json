@@ -1,16 +1,15 @@
 {
- "at": 1796753387295,
+ "at": 1796787651338,
  "list": [
   {
-   "id": "espn-1525664",
+   "id": "cur-SouthAfrica-Bangladesh-20261201",
    "name": "South Africa vs Bangladesh, 1st ODI",
-   "series": "Bangladesh tour of South Africa 2026/27 · 1st ODI",
+   "series": "Bangladesh tour of South Africa 2026 · 1st ODI",
    "fmt": "odi",
    "a": "South Africa",
    "b": "Bangladesh",
-   "start": 1796112000000,
-   "venue": "Buffalo Park, KuGumpo City",
-   "status": "Result"
+   "start": 1796124600000,
+   "venue": "Buffalo Park, East London"
   },
   {
    "id": "espn-1528710",
@@ -54,145 +53,7 @@
    "b": "Uganda",
    "start": 1796526900000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Result",
-   "sq": {
-    "Nepal": [
-     [
-      "Arjun Kumal",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Kushal Bhurtel",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Aasif Sheikh",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Rohit Paudel",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Rashid Khan",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Basir Ahamad",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Gulsan Jha",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Karan KC",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Abhishesh Gautam",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Sandeep Lamichhane",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Lalit Rajbanshi",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Uganda": [
-     [
-      "Charles Musemez",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Raghav Dhawan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Olipa Gerald",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Alpesh Ramjani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sumeet Verma",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dinesh Nakrani",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Riazat Ali Shah",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Kenneth Waiswa",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Joseph Baguma",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Juma Miyagi",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Bilal Hassan",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1525666",
@@ -352,37 +213,73 @@
    "b": "New Zealand",
    "start": 1796782800000,
    "venue": "Perth Stadium",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "Australia": [
      [
-      "Pat Cummins",
-      "bowl",
-      0,
-      1
-     ],
-     [
-      "Scott Boland",
-      "bowl",
-      0,
+      "Travis Head",
+      "bat",
+      1,
       0
      ],
      [
-      "Alex Carey",
-      "wk",
-      0,
+      "Matt Renshaw",
+      "bat",
+      1,
       0
      ],
      [
       "Jack Clayton",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Steven Smith",
+      "bat",
+      1,
       0
      ],
      [
       "Cameron Green",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Josh Inglis",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Alex Carey",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Pat Cummins",
+      "bowl",
+      1,
+      1
+     ],
+     [
+      "Mitchell Starc",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Corey Rocchiccioli",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Scott Boland",
+      "bowl",
+      1,
       0
      ],
      [
@@ -392,44 +289,8 @@
       0
      ],
      [
-      "Travis Head",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Josh Inglis",
-      "wk",
-      0,
-      0
-     ],
-     [
       "Michael Neser",
       "all",
-      0,
-      0
-     ],
-     [
-      "Matt Renshaw",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Corey Rocchiccioli",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Steven Smith",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Mitchell Starc",
-      "bowl",
       0,
       0
      ],
@@ -444,19 +305,67 @@
      [
       "Tom Latham",
       "wk",
-      0,
+      1,
       1
-     ],
-     [
-      "Tom Blundell",
-      "wk",
-      0,
-      0
      ],
      [
       "Devon Conway",
       "wk",
-      0,
+      1,
+      0
+     ],
+     [
+      "Henry Nicholls",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Rachin Ravindra",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Daryl Mitchell",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Tom Blundell",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Glenn Phillips",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nathan Smith",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Kyle Jamieson",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Matt Henry",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Will O’Rourke",
+      "bowl",
+      1,
       0
      ],
      [
@@ -478,56 +387,8 @@
       0
      ],
      [
-      "Matt Henry",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Kyle Jamieson",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Daryl Mitchell",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Henry Nicholls",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Will O’Rourke",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Glenn Phillips",
-      "all",
-      0,
-      0
-     ],
-     [
       "Michael Rae",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Rachin Ravindra",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Nathan Smith",
-      "all",
       0,
       0
      ],
@@ -929,7 +790,7 @@
    "fmt": "t20",
    "a": "South Africa",
    "b": "Bangladesh",
-   "start": 1797078600000,
+   "start": 1797091200000,
    "venue": "Willowmoore Park, Benoni",
    "status": "Scheduled",
    "sq": {
@@ -1317,7 +1178,7 @@
    "fmt": "t20",
    "a": "South Africa",
    "b": "Bangladesh",
-   "start": 1797165000000,
+   "start": 1797177600000,
    "venue": "SuperSport Park, Centurion",
    "status": "Scheduled",
    "sq": {
@@ -2686,193 +2547,7 @@
    "b": "Uganda",
    "start": 1797822900000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Scheduled",
-   "sq": {
-    "Canada": [
-     [
-      "Hamza Tariq",
-      "wk",
-      0,
-      1
-     ],
-     [
-      "Aaditya Varadarajan",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Toby Albert",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Ali Nadeem",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Warren Campbell",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Samit Gohel",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kaleem Sana",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nicholas Kirton",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Akhil Kumar",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Yuvraaj Samra",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Sheel Patel",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Shivam Sharma",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Sukhjinder Singh",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Harsh Thaker",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Zahid Shirzad",
-      "bowl",
-      0,
-      0
-     ]
-    ],
-    "Uganda": [
-     [
-      "Riazat Ali Shah",
-      "all",
-      0,
-      1
-     ],
-     [
-      "Joseph Baguma",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Bilal Hassan",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Cosmas Kyewuta",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Juma Miyagi",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Charles Musemez",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Matthew Musinguzi",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Dinesh Nakrani",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Robinson Obuya",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Olipa Gerald",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Sarvesh Patil",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Raghav Dhawan",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Alpesh Ramjani",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Sumeet Verma",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Kenneth Waiswa",
-      "all",
-      0,
-      0
-     ]
-    ]
-   }
+   "status": "Scheduled"
   },
   {
    "id": "espn-1529238",
