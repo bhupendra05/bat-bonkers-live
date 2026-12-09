@@ -1,16 +1,6 @@
 {
- "at": 1796787651338,
+ "at": 1796838666657,
  "list": [
-  {
-   "id": "cur-SouthAfrica-Bangladesh-20261201",
-   "name": "South Africa vs Bangladesh, 1st ODI",
-   "series": "Bangladesh tour of South Africa 2026 · 1st ODI",
-   "fmt": "odi",
-   "a": "South Africa",
-   "b": "Bangladesh",
-   "start": 1796124600000,
-   "venue": "Buffalo Park, East London"
-  },
   {
    "id": "espn-1528710",
    "name": "Australia vs England, 5th T20I",
@@ -213,7 +203,7 @@
    "b": "New Zealand",
    "start": 1796782800000,
    "venue": "Perth Stadium",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "Australia": [
      [
@@ -2547,7 +2537,193 @@
    "b": "Uganda",
    "start": 1797822900000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Canada": [
+     [
+      "Hamza Tariq",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Aaditya Varadarajan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Toby Albert",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ali Nadeem",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Warren Campbell",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Samit Gohel",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Kaleem Sana",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Nicholas Kirton",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Akhil Kumar",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Yuvraaj Samra",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Sheel Patel",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Shivam Sharma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Sukhjinder Singh",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Harsh Thaker",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Zahid Shirzad",
+      "bowl",
+      0,
+      0
+     ]
+    ],
+    "Uganda": [
+     [
+      "Riazat Ali Shah",
+      "all",
+      0,
+      1
+     ],
+     [
+      "Joseph Baguma",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Bilal Hassan",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Cosmas Kyewuta",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Juma Miyagi",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Charles Musemez",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Matthew Musinguzi",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Dinesh Nakrani",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Robinson Obuya",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Olipa Gerald",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Sarvesh Patil",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Raghav Dhawan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Alpesh Ramjani",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Sumeet Verma",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Kenneth Waiswa",
+      "all",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1529238",
