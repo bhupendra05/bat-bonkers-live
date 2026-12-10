@@ -1,16 +1,15 @@
 {
- "at": 1796838666657,
+ "at": 1796888066653,
  "list": [
   {
-   "id": "espn-1528710",
+   "id": "cur-Australia-England-20261202",
    "name": "Australia vs England, 5th T20I",
-   "series": "England tour of Australia 2026/27 · 5th T20I",
+   "series": "England tour of Australia 2026 · 5th T20I",
    "fmt": "t20",
    "a": "Australia",
    "b": "England",
    "start": 1796199300000,
-   "venue": "Manuka Oval, Canberra",
-   "status": "Result"
+   "venue": "Manuka Oval, Canberra"
   },
   {
    "id": "espn-1561101",
@@ -203,7 +202,7 @@
    "b": "New Zealand",
    "start": 1796782800000,
    "venue": "Perth Stadium",
-   "status": "Stumps",
+   "status": "Live",
    "sq": {
     "Australia": [
      [
