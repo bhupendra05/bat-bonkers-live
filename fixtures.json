@@ -1,5 +1,5 @@
 {
- "at": 1796952552936,
+ "at": 1797012140387,
  "list": [
   {
    "id": "espn-1561101",
@@ -404,179 +404,197 @@
    "sq": {
     "Canada": [
      [
-      "Hamza Tariq",
-      "wk",
-      0,
-      1
-     ],
-     [
       "Aaditya Varadarajan",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Toby Albert",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Ali Nadeem",
       "wk",
-      0,
+      1,
       0
      ],
      [
       "Warren Campbell",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Samit Gohel",
       "bat",
-      0,
+      1,
       0
+     ],
+     [
+      "Hamza Tariq",
+      "wk",
+      1,
+      1
      ],
      [
       "Kaleem Sana",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Nicholas Kirton",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Akhil Kumar",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Yuvraaj Samra",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Sheel Patel",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Shivam Sharma",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Sukhjinder Singh",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Harsh Thaker",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Zahid Shirzad",
       "bowl",
-      0,
+      1,
       0
      ]
     ],
     "Namibia": [
      [
-      "Gerhard Erasmus",
-      "all",
-      0,
-      1
-     ],
-     [
       "Jan Balt",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Jack Brassell",
       "bowl",
-      0,
+      1,
       0
+     ],
+     [
+      "Gerhard Erasmus",
+      "all",
+      1,
+      1
      ],
      [
       "Jan Frylinck",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Zane Green",
       "wk",
-      0,
+      1,
       0
      ],
      [
       "Max Heingo",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Malan Kruger",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Willem Myburgh",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Bernard Scholtz",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Tim Short",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "JJ Smit",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Waldo Smith",
+      "all",
+      1,
       0
      ],
      [
       "Louren Steenkamp",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Ruben Trumpelmann",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Michael van Lingen",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Rudi van Vuuren",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Alexander Busing-Volschenk",
+      "all",
+      1,
       0
      ]
     ]
@@ -884,12 +902,6 @@
       1
      ],
      [
-      "Pathum Nissanka",
-      "bat",
-      0,
-      1
-     ],
-     [
       "Dushmantha Chameera",
       "bowl",
       0,
@@ -940,6 +952,12 @@
      [
       "Kamindu Mendis",
       "all",
+      0,
+      0
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
       0,
       0
      ],
@@ -1469,12 +1487,6 @@
       1
      ],
      [
-      "Pathum Nissanka",
-      "bat",
-      0,
-      1
-     ],
-     [
       "Dushmantha Chameera",
       "bowl",
       0,
@@ -1525,6 +1537,12 @@
      [
       "Kamindu Mendis",
       "all",
+      0,
+      0
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
       0,
       0
      ],
@@ -2254,7 +2272,7 @@
       "Pathum Nissanka",
       "bat",
       0,
-      1
+      0
      ],
      [
       "Dushmantha Chameera",
@@ -3542,14 +3560,15 @@
    "status": "Scheduled"
   },
   {
-   "id": "cur-SouthAfrica-England-20270110",
+   "id": "espn-1525674",
    "name": "South Africa vs England, 1st ODI",
-   "series": "England tour of South Africa 2026-27 · 1st ODI",
+   "series": "England tour of South Africa 2026/27 · 1st ODI",
    "fmt": "odi",
    "a": "South Africa",
    "b": "England",
-   "start": 1799578800000,
-   "venue": "Boland Park, Paarl"
+   "start": 1799568000000,
+   "venue": "Boland Park, Paarl",
+   "status": "Scheduled"
   },
   {
    "id": "cur-SouthAfrica-England-20270113",
