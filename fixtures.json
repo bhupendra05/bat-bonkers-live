@@ -1,16 +1,6 @@
 {
- "at": 1796888066653,
+ "at": 1796952552936,
  "list": [
-  {
-   "id": "cur-Australia-England-20261202",
-   "name": "Australia vs England, 5th T20I",
-   "series": "England tour of Australia 2026 · 5th T20I",
-   "fmt": "t20",
-   "a": "Australia",
-   "b": "England",
-   "start": 1796199300000,
-   "venue": "Manuka Oval, Canberra"
-  },
   {
    "id": "espn-1561101",
    "name": "Namibia vs Uganda, 2nd Match",
@@ -53,145 +43,7 @@
    "b": "Bangladesh",
    "start": 1796643000000,
    "venue": "Newlands, Cape Town",
-   "status": "Result",
-   "sq": {
-    "South Africa": [
-     [
-      "Jordan Hermann",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Tony de Zorzi",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Dewald Brevis",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Bjorn Fortuin",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Duan Jansen",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Tiaan van Vuuren",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Keshav Maharaj",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Quinton de Kock",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Lungi Ngidi",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Bangladesh": [
-     [
-      "Najmul Hossain Shanto",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Mohammad Naim",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Litton Das",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Towhid Hridoy",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jaker Ali",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Mehidy Hasan Miraz",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Taskin Ahmed",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Khaled Ahmed",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Tanvir Islam",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Ripon Mondol",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1528711",
@@ -202,7 +54,7 @@
    "b": "New Zealand",
    "start": 1796782800000,
    "venue": "Perth Stadium",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "Australia": [
      [
@@ -310,6 +162,12 @@
       0
      ],
      [
+      "Will O’Rourke",
+      "bowl",
+      1,
+      0
+     ],
+     [
       "Rachin Ravindra",
       "all",
       1,
@@ -347,12 +205,6 @@
      ],
      [
       "Matt Henry",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Will O’Rourke",
       "bowl",
       1,
       0
@@ -399,183 +251,141 @@
    "b": "Bangladesh",
    "start": 1796918400000,
    "venue": "Diamond Oval, Kimberley",
-   "status": "Scheduled",
+   "status": "Result",
    "sq": {
     "South Africa": [
      [
-      "Bjorn Fortuin",
-      "bowl",
-      0,
-      1
-     ],
-     [
-      "Dewald Brevis",
+      "Jordan Hermann",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Gerald Coetzee",
-      "bowl",
-      0,
+      "Sinethemba Qeshile",
+      "wk",
+      1,
       0
      ],
      [
       "Connor Esterhuizen",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Dewald Brevis",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Tristan Stubbs",
+      "bat",
+      1,
       0
      ],
      [
       "Donovan Ferreira",
       "all",
-      0,
+      1,
       0
      ],
      [
-      "Jordan Hermann",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kwena Maphaka",
+      "Eathan Bosch",
       "bowl",
-      0,
+      1,
       0
      ],
      [
-      "Nqobani Mokoena",
+      "Bjorn Fortuin",
       "bowl",
-      0,
-      0
+      1,
+      1
      ],
      [
-      "Nqabayomzi Peter",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lhuan-dre Pretorius",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "wk",
-      0,
+      "Tiaan van Vuuren",
+      "all",
+      1,
       0
      ],
      [
       "Prenelan Subrayen",
       "all",
-      0,
+      1,
       0
      ],
      [
-      "Tiaan van Vuuren",
-      "all",
-      0,
+      "Nqobani Mokoena",
+      "bowl",
+      1,
       0
      ]
     ],
     "Bangladesh": [
      [
-      "Litton Das",
-      "wk",
-      0,
-      1
-     ],
-     [
-      "Towhid Hridoy",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Ariful Islam",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Mahedi Hasan",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Ripon Mondol",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Mustafizur Rahman",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nasum Ahmed",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Rishad Hossain",
-      "all",
-      0,
-      0
-     ],
-     [
       "Saif Hassan",
       "all",
-      0,
-      0
-     ],
-     [
-      "Shamim Hossain",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Shoriful Islam",
-      "bowl",
-      0,
+      1,
       0
      ],
      [
       "Tanzid Hasan",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Taskin Ahmed",
-      "bowl",
-      0,
-      0
+      "Litton Das",
+      "wk",
+      1,
+      1
      ],
      [
-      "Yasir Ali",
+      "Towhid Hridoy",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Parvez Hossain Emon",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Shamim Hossain",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nasum Ahmed",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Rishad Hossain",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Mustafizur Rahman",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Khaled Ahmed",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Ripon Mondol",
+      "bowl",
+      1,
       0
      ]
     ]
