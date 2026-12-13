@@ -1,5 +1,5 @@
 {
- "at": 1797127091250,
+ "at": 1797177295223,
  "list": [
   {
    "id": "espn-1561104",
@@ -32,7 +32,7 @@
    "b": "New Zealand",
    "start": 1796782800000,
    "venue": "Perth Stadium",
-   "status": "Stumps"
+   "status": "Result"
   },
   {
    "id": "espn-1525667",
@@ -490,48 +490,78 @@
    "b": "Sri Lanka",
    "start": 1797150600000,
    "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "India": [
      [
+      "Rohit Sharma",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Shubman Gill",
       "bat",
-      0,
+      1,
       1
      ],
      [
-      "KL Rahul",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Arshdeep Singh",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Jasprit Bumrah",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Ruturaj Gaikwad",
+      "Virat Kohli",
       "bat",
-      0,
-      0
-     ],
-     [
-      "Gurnoor Brar",
-      "bowl",
-      0,
+      1,
       0
      ],
      [
       "Ishan Kishan",
       "wk",
+      1,
+      0
+     ],
+     [
+      "KL Rahul",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Ravindra Jadeja",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nitish Kumar Reddy",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Gurnoor Brar",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Arshdeep Singh",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Kuldeep Yadav",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Jasprit Bumrah",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Ruturaj Gaikwad",
+      "bat",
       0,
       0
      ],
@@ -542,38 +572,8 @@
       0
      ],
      [
-      "Ravindra Jadeja",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Virat Kohli",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kuldeep Yadav",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Mohammed Siraj",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Nitish Kumar Reddy",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Rohit Sharma",
-      "bat",
       0,
       0
      ],
@@ -586,50 +586,74 @@
     ],
     "Sri Lanka": [
      [
-      "Kusal Mendis",
-      "wk",
-      0,
-      1
-     ],
-     [
-      "Dushmantha Chameera",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Sonal Dinusha",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Asitha Fernando",
-      "bowl",
-      0,
+      "Pathum Nissanka",
+      "bat",
+      1,
       0
      ],
      [
       "Avishka Fernando",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Wanindu Hasaranga",
-      "all",
-      0,
+      "Kusal Mendis",
+      "wk",
+      1,
+      1
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      1,
       0
      ],
      [
       "Janith Liyanage",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Wanindu Hasaranga",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Dushmantha Chameera",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Asitha Fernando",
+      "bowl",
+      1,
       0
      ],
      [
       "Dilshan Madushanka",
       "bowl",
+      1,
+      0
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
       0,
       0
      ],
@@ -646,31 +670,7 @@
       0
      ],
      [
-      "Pathum Nissanka",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Pavan Rathnayake",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Dasun Shanaka",
-      "all",
-      0,
-      0
-     ],
-     [
       "Maheesh Theekshana",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Dunith Wellalage",
       "bowl",
       0,
       0
@@ -691,15 +691,69 @@
    "sq": {
     "South Africa": [
      [
-      "Bjorn Fortuin",
-      "bowl",
-      0,
-      1
+      "Jordan Hermann",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Sinethemba Qeshile",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Matthew Breetzke",
+      "bat",
+      1,
+      0
      ],
      [
       "Dewald Brevis",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Tristan Stubbs",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Donovan Ferreira",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Eathan Bosch",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Bjorn Fortuin",
+      "bowl",
+      1,
+      1
+     ],
+     [
+      "Tiaan van Vuuren",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Prenelan Subrayen",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nqobani Mokoena",
+      "bowl",
+      1,
       0
      ],
      [
@@ -715,25 +769,7 @@
       0
      ],
      [
-      "Donovan Ferreira",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Jordan Hermann",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Kwena Maphaka",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nqobani Mokoena",
       "bowl",
       0,
       0
@@ -749,43 +785,73 @@
       "wk",
       0,
       0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Prenelan Subrayen",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Tiaan van Vuuren",
-      "all",
-      0,
-      0
      ]
     ],
     "Bangladesh": [
      [
+      "Saif Hassan",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Tanzid Hasan",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Litton Das",
       "wk",
-      0,
+      1,
       1
      ],
      [
       "Towhid Hridoy",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Parvez Hossain Emon",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Shamim Hossain",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nasum Ahmed",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Rishad Hossain",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Mustafizur Rahman",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Ripon Mondol",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Khaled Ahmed",
+      "bowl",
+      1,
       0
      ],
      [
@@ -801,56 +867,8 @@
       0
      ],
      [
-      "Ripon Mondol",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Mustafizur Rahman",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nasum Ahmed",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Rishad Hossain",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Saif Hassan",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Shamim Hossain",
-      "all",
-      0,
-      0
-     ],
-     [
       "Shoriful Islam",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Tanzid Hasan",
-      "bat",
       0,
       0
      ],
@@ -882,185 +900,185 @@
    "sq": {
     "Nepal": [
      [
-      "Sandeep Lamichhane",
-      "bowl",
-      0,
-      1
-     ],
-     [
       "Aasif Sheikh",
       "wk",
-      0,
+      1,
       0
      ],
      [
       "Abhishesh Gautam",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Dipendra Singh Airee",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Basir Ahamad",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Kushal Bhurtel",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Gulsan Jha",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Karan KC",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Dev Khanal",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Arjun Kumal",
       "bat",
-      0,
+      1,
       0
+     ],
+     [
+      "Sandeep Lamichhane",
+      "bowl",
+      1,
+      1
      ],
      [
       "Ishan Pandey",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Rohit Paudel",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Lalit Rajbanshi",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Rashid Khan",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Nandan Yadav",
       "bowl",
-      0,
+      1,
       0
      ]
     ],
     "Canada": [
      [
-      "Hamza Tariq",
-      "wk",
-      0,
-      1
-     ],
-     [
       "Aaditya Varadarajan",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Toby Albert",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Ali Nadeem",
       "wk",
-      0,
+      1,
       0
      ],
      [
       "Warren Campbell",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Samit Gohel",
       "bat",
-      0,
+      1,
       0
+     ],
+     [
+      "Hamza Tariq",
+      "wk",
+      1,
+      1
      ],
      [
       "Kaleem Sana",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Nicholas Kirton",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Akhil Kumar",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Yuvraaj Samra",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Sheel Patel",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Shivam Sharma",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Sukhjinder Singh",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Harsh Thaker",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Zahid Shirzad",
       "bowl",
-      0,
+      1,
       0
      ]
     ]
@@ -1324,6 +1342,12 @@
       0
      ],
      [
+      "Matthew Kuhnemann",
+      "bowl",
+      0,
+      0
+     ],
+     [
       "Michael Neser",
       "all",
       0,
@@ -1336,12 +1360,6 @@
       0
      ],
      [
-      "Corey Rocchiccioli",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Steven Smith",
       "bat",
       0,
@@ -1349,6 +1367,12 @@
      ],
      [
       "Mitchell Starc",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mitchell Swepson",
       "bowl",
       0,
       0
@@ -2697,6 +2721,12 @@
       0
      ],
      [
+      "Matthew Kuhnemann",
+      "bowl",
+      0,
+      0
+     ],
+     [
       "Michael Neser",
       "all",
       0,
@@ -2709,12 +2739,6 @@
       0
      ],
      [
-      "Corey Rocchiccioli",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Steven Smith",
       "bat",
       0,
@@ -2722,6 +2746,12 @@
      ],
      [
       "Mitchell Starc",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mitchell Swepson",
       "bowl",
       0,
       0
@@ -3236,7 +3266,193 @@
    "b": "England",
    "start": 1798965000000,
    "venue": "Newlands, Cape Town",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "South Africa": [
+     [
+      "Temba Bavuma",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Marques Ackerman",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "David Bedingham",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Corbin Bosch",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Tony de Zorzi",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Simon Harmer",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Marco Jansen",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Keshav Maharaj",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Aiden Markram",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Wiaan Mulder",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Lungi Ngidi",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Anrich Nortje",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Lhuan-dre Pretorius",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Kagiso Rabada",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ryan Rickelton",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Zubayr Hamza",
+      "bat",
+      0,
+      0
+     ]
+    ],
+    "England": [
+     [
+      "Joe Root",
+      "bat",
+      0,
+      1
+     ],
+     [
+      "Jofra Archer",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Gus Atkinson",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Sonny Baker",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Harry Brook",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Sam Cook",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jordan Cox",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Ben Duckett",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Emilio Gay",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Dan Lawrence",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ben McKinney",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Liam Patterson-White",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Ollie Robinson",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jamie Smith",
+      "wk",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1528714",
