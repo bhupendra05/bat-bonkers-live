@@ -1,17 +1,6 @@
 {
- "at": 1797177295223,
+ "at": 1797229378724,
  "list": [
-  {
-   "id": "espn-1561104",
-   "name": "Nepal vs Uganda, 5th Match",
-   "series": "ICC Cricket World Cup Qualifier Play-off · 5th Match",
-   "fmt": "odi",
-   "a": "Nepal",
-   "b": "Uganda",
-   "start": 1796526900000,
-   "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Result"
-  },
   {
    "id": "espn-1525666",
    "name": "South Africa vs Bangladesh, 3rd ODI",
@@ -43,145 +32,7 @@
    "b": "Bangladesh",
    "start": 1796918400000,
    "venue": "Diamond Oval, Kimberley",
-   "status": "Result",
-   "sq": {
-    "South Africa": [
-     [
-      "Jordan Hermann",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Connor Esterhuizen",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Dewald Brevis",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Donovan Ferreira",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Eathan Bosch",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Bjorn Fortuin",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Tiaan van Vuuren",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Prenelan Subrayen",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nqobani Mokoena",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Bangladesh": [
-     [
-      "Saif Hassan",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tanzid Hasan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Litton Das",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Towhid Hridoy",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Shamim Hossain",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nasum Ahmed",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Rishad Hossain",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Mustafizur Rahman",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Khaled Ahmed",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Ripon Mondol",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1561113",
@@ -490,7 +341,7 @@
    "b": "Sri Lanka",
    "start": 1797150600000,
    "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "India": [
      [
@@ -513,7 +364,7 @@
      ],
      [
       "Ishan Kishan",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -557,30 +408,6 @@
       "Jasprit Bumrah",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Ruturaj Gaikwad",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Shreyas Iyer",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Mohammed Siraj",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Washington Sundar",
-      "all",
-      0,
       0
      ]
     ],
@@ -650,30 +477,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Sonal Dinusha",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Eshan Malinga",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Kamindu Mendis",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Maheesh Theekshana",
-      "bowl",
-      0,
-      0
      ]
     ]
    }
@@ -687,7 +490,7 @@
    "b": "Bangladesh",
    "start": 1797177600000,
    "venue": "SuperSport Park, Centurion",
-   "status": "Scheduled",
+   "status": "No result",
    "sq": {
     "South Africa": [
      [
@@ -698,7 +501,7 @@
      ],
      [
       "Sinethemba Qeshile",
-      "bat",
+      "wk",
       1,
       0
      ],
@@ -716,7 +519,7 @@
      ],
      [
       "Tristan Stubbs",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -755,36 +558,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Gerald Coetzee",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Connor Esterhuizen",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kwena Maphaka",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nqabayomzi Peter",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lhuan-dre Pretorius",
-      "wk",
-      0,
-      0
      ]
     ],
     "Bangladesh": [
@@ -814,7 +587,7 @@
      ],
      [
       "Parvez Hossain Emon",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -825,13 +598,13 @@
       0
      ],
      [
-      "Nasum Ahmed",
+      "Rishad Hossain",
       "all",
       1,
       0
      ],
      [
-      "Rishad Hossain",
+      "Nasum Ahmed",
       "all",
       1,
       0
@@ -853,36 +626,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Ariful Islam",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Mahedi Hasan",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Shoriful Islam",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Taskin Ahmed",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Yasir Ali",
-      "bat",
-      0,
-      0
      ]
     ]
    }
@@ -896,33 +639,9 @@
    "b": "Canada",
    "start": 1797218100000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Scheduled",
+   "status": "Innings break",
    "sq": {
     "Nepal": [
-     [
-      "Aasif Sheikh",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Abhishesh Gautam",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dipendra Singh Airee",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Basir Ahamad",
-      "bat",
-      1,
-      0
-     ],
      [
       "Kushal Bhurtel",
       "bat",
@@ -930,34 +649,10 @@
       0
      ],
      [
-      "Gulsan Jha",
-      "all",
+      "Aasif Sheikh",
+      "wk",
       1,
       0
-     ],
-     [
-      "Karan KC",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dev Khanal",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Arjun Kumal",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sandeep Lamichhane",
-      "bowl",
-      1,
-      1
      ],
      [
       "Ishan Pandey",
@@ -972,45 +667,75 @@
       0
      ],
      [
+      "Basir Ahamad",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Dipendra Singh Airee",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Gulsan Jha",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Abhishesh Gautam",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Karan KC",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Sandeep Lamichhane",
+      "bowl",
+      1,
+      1
+     ],
+     [
       "Lalit Rajbanshi",
       "bowl",
       1,
       0
      ],
      [
+      "Dev Khanal",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Arjun Kumal",
+      "bat",
+      0,
+      0
+     ],
+     [
       "Rashid Khan",
       "all",
-      1,
+      0,
       0
      ],
      [
       "Nandan Yadav",
       "bowl",
-      1,
+      0,
       0
      ]
     ],
     "Canada": [
      [
-      "Aaditya Varadarajan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Toby Albert",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Ali Nadeem",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Warren Campbell",
+      "Yuvraaj Samra",
       "bat",
       1,
       0
@@ -1022,32 +747,32 @@
       0
      ],
      [
+      "Ali Nadeem",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Harsh Thaker",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Saad Bin Zafar",
+      "all",
+      1,
+      0
+     ],
+     [
       "Hamza Tariq",
       "wk",
       1,
       1
      ],
      [
-      "Kaleem Sana",
-      "bowl",
-      1,
-      0
-     ],
-     [
       "Nicholas Kirton",
       "all",
-      1,
-      0
-     ],
-     [
-      "Akhil Kumar",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Yuvraaj Samra",
-      "bat",
       1,
       0
      ],
@@ -1070,15 +795,39 @@
       0
      ],
      [
-      "Harsh Thaker",
-      "all",
+      "Kaleem Sana",
+      "bowl",
       1,
+      0
+     ],
+     [
+      "Aaditya Varadarajan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Toby Albert",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Warren Campbell",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Akhil Kumar",
+      "all",
+      0,
       0
      ],
      [
       "Zahid Shirzad",
       "bowl",
-      1,
+      0,
       0
      ]
     ]
@@ -3463,7 +3212,199 @@
    "b": "New Zealand",
    "start": 1799019000000,
    "venue": "Sydney Cricket Ground",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Australia": [
+     [
+      "Pat Cummins",
+      "bowl",
+      0,
+      1
+     ],
+     [
+      "Scott Boland",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Alex Carey",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Jack Clayton",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Cameron Green",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Josh Hazlewood",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Travis Head",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Josh Inglis",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Matthew Kuhnemann",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Michael Neser",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Matt Renshaw",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Steven Smith",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Mitchell Starc",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Mitchell Swepson",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jake Weatherald",
+      "bat",
+      0,
+      0
+     ]
+    ],
+    "New Zealand": [
+     [
+      "Tom Latham",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Tom Blundell",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Devon Conway",
+      "wk",
+      0,
+      0
+     ],
+     [
+      "Jacob Duffy",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Matthew Fisher",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Dean Foxcroft",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Matt Henry",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kyle Jamieson",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Daryl Mitchell",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Henry Nicholls",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Will O’Rourke",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Glenn Phillips",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Michael Rae",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Rachin Ravindra",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Nathan Smith",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Will Young",
+      "bat",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1525674",
