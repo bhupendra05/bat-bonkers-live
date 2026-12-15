@@ -1,16 +1,15 @@
 {
- "at": 1797229378724,
+ "at": 1797310745360,
  "list": [
   {
-   "id": "espn-1525666",
+   "id": "cur-SouthAfrica-Bangladesh-20261207",
    "name": "South Africa vs Bangladesh, 3rd ODI",
-   "series": "Bangladesh tour of South Africa 2026/27 · 3rd ODI",
+   "series": "Bangladesh tour of South Africa 2026 · 3rd ODI",
    "fmt": "odi",
    "a": "South Africa",
    "b": "Bangladesh",
    "start": 1796643000000,
-   "venue": "Newlands, Cape Town",
-   "status": "Result"
+   "venue": "Newlands, Cape Town"
   },
   {
    "id": "espn-1528711",
@@ -43,145 +42,7 @@
    "b": "Namibia",
    "start": 1797045300000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Result",
-   "sq": {
-    "Canada": [
-     [
-      "Yuvraaj Samra",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Toby Albert",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Ali Nadeem",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Harsh Thaker",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nicholas Kirton",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Hamza Tariq",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Shivam Sharma",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sukhjinder Singh",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Sheel Patel",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Kaleem Sana",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Zahid Shirzad",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Namibia": [
-     [
-      "Michael van Lingen",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Louren Steenkamp",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jan Frylinck",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Gerhard Erasmus",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Malan Kruger",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Zane Green",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "JJ Smit",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Waldo Smith",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Max Heingo",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Bernard Scholtz",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Jack Brassell",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1525668",
@@ -639,7 +500,7 @@
    "b": "Canada",
    "start": 1797218100000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Innings break",
+   "status": "Result",
    "sq": {
     "Nepal": [
      [
@@ -667,14 +528,14 @@
       0
      ],
      [
-      "Basir Ahamad",
-      "bat",
+      "Dipendra Singh Airee",
+      "all",
       1,
       0
      ],
      [
-      "Dipendra Singh Airee",
-      "all",
+      "Basir Ahamad",
+      "bat",
       1,
       0
      ],
@@ -707,30 +568,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Dev Khanal",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Arjun Kumal",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Rashid Khan",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Nandan Yadav",
-      "bowl",
-      0,
-      0
      ]
     ],
     "Canada": [
@@ -748,7 +585,7 @@
      ],
      [
       "Ali Nadeem",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -798,36 +635,6 @@
       "Kaleem Sana",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Aaditya Varadarajan",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Toby Albert",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Warren Campbell",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Akhil Kumar",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Zahid Shirzad",
-      "bowl",
-      0,
       0
      ]
     ]
@@ -3418,14 +3225,15 @@
    "status": "Scheduled"
   },
   {
-   "id": "cur-SouthAfrica-England-20270113",
+   "id": "espn-1525675",
    "name": "South Africa vs England, 2nd ODI",
-   "series": "England tour of South Africa 2026-27 · 2nd ODI",
+   "series": "England tour of South Africa 2026/27 · 2nd ODI",
    "fmt": "odi",
    "a": "South Africa",
    "b": "England",
-   "start": 1799838000000,
-   "venue": "Mangaung Oval, Bloemfontein"
+   "start": 1799839800000,
+   "venue": "Mangaung Oval, Bloemfontein",
+   "status": "Scheduled"
   },
   {
    "id": "cur-SouthAfrica-England-20270115",
