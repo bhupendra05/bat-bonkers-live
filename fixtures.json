@@ -1,5 +1,5 @@
 {
- "at": 1797387235322,
+ "at": 1797427660395,
  "list": [
   {
    "id": "espn-1528711",
@@ -54,145 +54,7 @@
    "b": "Sri Lanka",
    "start": 1797150600000,
    "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
-   "status": "Result",
-   "sq": {
-    "India": [
-     [
-      "Rohit Sharma",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Shubman Gill",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Virat Kohli",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Ishan Kishan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "KL Rahul",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Ravindra Jadeja",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nitish Kumar Reddy",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Gurnoor Brar",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Arshdeep Singh",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Kuldeep Yadav",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Jasprit Bumrah",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Sri Lanka": [
-     [
-      "Pathum Nissanka",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Avishka Fernando",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Kusal Mendis",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Pavan Rathnayake",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Janith Liyanage",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dasun Shanaka",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Wanindu Hasaranga",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dunith Wellalage",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dushmantha Chameera",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Asitha Fernando",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dilshan Madushanka",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1525669",
@@ -501,29 +363,77 @@
    "b": "Sri Lanka",
    "start": 1797409800000,
    "venue": "M.Chinnaswamy Stadium, Bengaluru",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "India": [
      [
+      "Rohit Sharma",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Shubman Gill",
       "bat",
-      0,
+      1,
       1
+     ],
+     [
+      "Virat Kohli",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Ishan Kishan",
+      "wk",
+      1,
+      0
      ],
      [
       "KL Rahul",
       "wk",
-      0,
+      1,
       0
      ],
      [
-      "Arshdeep Singh",
+      "Washington Sundar",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nitish Kumar Reddy",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Ravindra Jadeja",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Gurnoor Brar",
       "bowl",
-      0,
+      1,
+      0
+     ],
+     [
+      "Mohammed Siraj",
+      "bowl",
+      1,
       0
      ],
      [
       "Jasprit Bumrah",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Arshdeep Singh",
       "bowl",
       0,
       0
@@ -535,31 +445,7 @@
       0
      ],
      [
-      "Gurnoor Brar",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Ishan Kishan",
-      "wk",
-      0,
-      0
-     ],
-     [
       "Shreyas Iyer",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Ravindra Jadeja",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Virat Kohli",
       "bat",
       0,
       0
@@ -569,78 +455,78 @@
       "bowl",
       0,
       0
-     ],
-     [
-      "Mohammed Siraj",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nitish Kumar Reddy",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Rohit Sharma",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Washington Sundar",
-      "all",
-      0,
-      0
      ]
     ],
     "Sri Lanka": [
      [
-      "Kusal Mendis",
-      "wk",
-      0,
-      1
-     ],
-     [
-      "Dushmantha Chameera",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Sonal Dinusha",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Asitha Fernando",
-      "bowl",
-      0,
+      "Pathum Nissanka",
+      "bat",
+      1,
       0
      ],
      [
       "Avishka Fernando",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Wanindu Hasaranga",
-      "all",
-      0,
+      "Kusal Mendis",
+      "wk",
+      1,
+      1
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      1,
       0
      ],
      [
       "Janith Liyanage",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Wanindu Hasaranga",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Dushmantha Chameera",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Asitha Fernando",
+      "bowl",
+      1,
       0
      ],
      [
       "Dilshan Madushanka",
       "bowl",
+      1,
+      0
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
       0,
       0
      ],
@@ -657,31 +543,7 @@
       0
      ],
      [
-      "Pathum Nissanka",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Pavan Rathnayake",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Dasun Shanaka",
-      "all",
-      0,
-      0
-     ],
-     [
       "Maheesh Theekshana",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Dunith Wellalage",
       "bowl",
       0,
       0
@@ -3106,14 +2968,15 @@
    "status": "Scheduled"
   },
   {
-   "id": "cur-SouthAfrica-England-20270115",
+   "id": "espn-1525676",
    "name": "South Africa vs England, 3rd ODI",
-   "series": "England tour of South Africa 2026-27 · 3rd ODI",
+   "series": "England tour of South Africa 2026/27 · 3rd ODI",
    "fmt": "odi",
    "a": "South Africa",
    "b": "England",
-   "start": 1800010800000,
-   "venue": "Mangaung Oval, Bloemfontein"
+   "start": 1800000000000,
+   "venue": "Mangaung Oval, Bloemfontein",
+   "status": "Scheduled"
   },
   {
    "id": "cur-India-Australia-20270121",
