@@ -1,5 +1,5 @@
 {
- "at": 1797427660395,
+ "at": 1797459018443,
  "list": [
   {
    "id": "espn-1528711",
@@ -65,145 +65,7 @@
    "b": "Bangladesh",
    "start": 1797177600000,
    "venue": "SuperSport Park, Centurion",
-   "status": "No result",
-   "sq": {
-    "South Africa": [
-     [
-      "Jordan Hermann",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Matthew Breetzke",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Dewald Brevis",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Donovan Ferreira",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Eathan Bosch",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Bjorn Fortuin",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Tiaan van Vuuren",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Prenelan Subrayen",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nqobani Mokoena",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Bangladesh": [
-     [
-      "Saif Hassan",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tanzid Hasan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Litton Das",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Towhid Hridoy",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Shamim Hossain",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Rishad Hossain",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nasum Ahmed",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Mustafizur Rahman",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Ripon Mondol",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Khaled Ahmed",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "No result"
   },
   {
    "id": "espn-1561116",
@@ -363,7 +225,7 @@
    "b": "Sri Lanka",
    "start": 1797409800000,
    "venue": "M.Chinnaswamy Stadium, Bengaluru",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "India": [
      [
@@ -386,7 +248,7 @@
      ],
      [
       "Ishan Kishan",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -430,30 +292,6 @@
       "Jasprit Bumrah",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Arshdeep Singh",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Ruturaj Gaikwad",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Shreyas Iyer",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kuldeep Yadav",
-      "bowl",
-      0,
       0
      ]
     ],
@@ -522,30 +360,6 @@
       "Dilshan Madushanka",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Sonal Dinusha",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Eshan Malinga",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Kamindu Mendis",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Maheesh Theekshana",
-      "bowl",
-      0,
       0
      ]
     ]
