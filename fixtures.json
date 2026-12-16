@@ -1,16 +1,6 @@
 {
- "at": 1797310745360,
+ "at": 1797387235322,
  "list": [
-  {
-   "id": "cur-SouthAfrica-Bangladesh-20261207",
-   "name": "South Africa vs Bangladesh, 3rd ODI",
-   "series": "Bangladesh tour of South Africa 2026 · 3rd ODI",
-   "fmt": "odi",
-   "a": "South Africa",
-   "b": "Bangladesh",
-   "start": 1796643000000,
-   "venue": "Newlands, Cape Town"
-  },
   {
    "id": "espn-1528711",
    "name": "Australia vs New Zealand, 1st Test",
@@ -53,145 +43,7 @@
    "b": "Bangladesh",
    "start": 1797091200000,
    "venue": "Willowmoore Park, Benoni",
-   "status": "No result",
-   "sq": {
-    "South Africa": [
-     [
-      "Jordan Hermann",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sinethemba Qeshile",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Connor Esterhuizen",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Dewald Brevis",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Tristan Stubbs",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Donovan Ferreira",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Eathan Bosch",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Bjorn Fortuin",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Tiaan van Vuuren",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Prenelan Subrayen",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nqobani Mokoena",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Bangladesh": [
-     [
-      "Saif Hassan",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tanzid Hasan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Litton Das",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Towhid Hridoy",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Parvez Hossain Emon",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Shamim Hossain",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nasum Ahmed",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Rishad Hossain",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Mustafizur Rahman",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Ripon Mondol",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Taskin Ahmed",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "No result"
   },
   {
    "id": "espn-1529235",
@@ -1003,6 +855,12 @@
      ],
      [
       "Will O’Rourke",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ajaz Patel",
       "bowl",
       0,
       0
@@ -2387,6 +2245,12 @@
       0
      ],
      [
+      "Ajaz Patel",
+      "bowl",
+      0,
+      0
+     ],
+     [
       "Glenn Phillips",
       "all",
       0,
@@ -3176,6 +3040,12 @@
      ],
      [
       "Will O’Rourke",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Ajaz Patel",
       "bowl",
       0,
       0
