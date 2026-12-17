@@ -1,5 +1,5 @@
 {
- "at": 1797459018443,
+ "at": 1797473977068,
  "list": [
   {
    "id": "espn-1528711",
@@ -374,38 +374,80 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "Australia": [
      [
-      "Pat Cummins",
-      "bowl",
-      0,
-      1
-     ],
-     [
-      "Scott Boland",
-      "bowl",
-      0,
+      "Travis Head",
+      "bat",
+      1,
       0
      ],
      [
-      "Alex Carey",
-      "wk",
-      0,
+      "Matt Renshaw",
+      "bat",
+      1,
       0
      ],
      [
       "Jack Clayton",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Steven Smith",
+      "bat",
+      1,
       0
      ],
      [
       "Cameron Green",
       "all",
-      0,
+      1,
       0
+     ],
+     [
+      "Josh Inglis",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Alex Carey",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Michael Neser",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Mitchell Starc",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Scott Boland",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Mitchell Swepson",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Pat Cummins",
+      "bowl",
+      0,
+      1
      ],
      [
       "Josh Hazlewood",
@@ -414,49 +456,7 @@
       0
      ],
      [
-      "Travis Head",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Josh Inglis",
-      "wk",
-      0,
-      0
-     ],
-     [
       "Matthew Kuhnemann",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Michael Neser",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Matt Renshaw",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Steven Smith",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Mitchell Starc",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Mitchell Swepson",
       "bowl",
       0,
       0
@@ -472,31 +472,67 @@
      [
       "Tom Latham",
       "wk",
-      0,
+      1,
       1
-     ],
-     [
-      "Tom Blundell",
-      "wk",
-      0,
-      0
      ],
      [
       "Devon Conway",
       "wk",
-      0,
+      1,
+      0
+     ],
+     [
+      "Henry Nicholls",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Rachin Ravindra",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Daryl Mitchell",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Tom Blundell",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Glenn Phillips",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nathan Smith",
+      "all",
+      1,
       0
      ],
      [
       "Jacob Duffy",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Matthew Fisher",
       "bowl",
-      0,
+      1,
+      0
+     ],
+     [
+      "Michael Rae",
+      "bowl",
+      1,
       0
      ],
      [
@@ -518,18 +554,6 @@
       0
      ],
      [
-      "Daryl Mitchell",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Henry Nicholls",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Will O’Rourke",
       "bowl",
       0,
@@ -538,30 +562,6 @@
      [
       "Ajaz Patel",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Glenn Phillips",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Michael Rae",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Rachin Ravindra",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Nathan Smith",
-      "all",
       0,
       0
      ],
@@ -2790,6 +2790,17 @@
    "b": "England",
    "start": 1800000000000,
    "venue": "Mangaung Oval, Bloemfontein",
+   "status": "Scheduled"
+  },
+  {
+   "id": "espn-1539444",
+   "name": "New Zealand vs Sri Lanka, 1st ODI",
+   "series": "Sri Lanka tour of New Zealand 2026/27 · 1st ODI",
+   "fmt": "odi",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "start": 1800050400000,
+   "venue": "McLean Park, Napier",
    "status": "Scheduled"
   },
   {
