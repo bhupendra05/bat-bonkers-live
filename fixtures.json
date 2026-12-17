@@ -1,17 +1,6 @@
 {
- "at": 1797473977068,
+ "at": 1797504905065,
  "list": [
-  {
-   "id": "espn-1528711",
-   "name": "Australia vs New Zealand, 1st Test",
-   "series": "New Zealand tour of Australia 2026/27 · 1st Test",
-   "fmt": "test",
-   "a": "Australia",
-   "b": "New Zealand",
-   "start": 1796782800000,
-   "venue": "Perth Stadium",
-   "status": "Result"
-  },
   {
    "id": "espn-1525667",
    "name": "South Africa vs Bangladesh, 1st T20I",
@@ -76,145 +65,7 @@
    "b": "Canada",
    "start": 1797218100000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Result",
-   "sq": {
-    "Nepal": [
-     [
-      "Kushal Bhurtel",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Aasif Sheikh",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Ishan Pandey",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Rohit Paudel",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dipendra Singh Airee",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Basir Ahamad",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Gulsan Jha",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Abhishesh Gautam",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Karan KC",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sandeep Lamichhane",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Lalit Rajbanshi",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Canada": [
-     [
-      "Yuvraaj Samra",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Samit Gohel",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Ali Nadeem",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Harsh Thaker",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Saad Bin Zafar",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Hamza Tariq",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Nicholas Kirton",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sheel Patel",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Shivam Sharma",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sukhjinder Singh",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Kaleem Sana",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1529236",
@@ -374,7 +225,7 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "Australia": [
      [
@@ -583,19 +434,73 @@
    "b": "England",
    "start": 1797494400000,
    "venue": "The Wanderers Stadium, Johannesburg",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "South Africa": [
      [
-      "Temba Bavuma",
+      "Aiden Markram",
       "bat",
-      0,
-      1
+      1,
+      0
      ],
      [
       "Marques Ackerman",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Zubayr Hamza",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Temba Bavuma",
+      "bat",
+      1,
+      1
+     ],
+     [
+      "Lhuan-dre Pretorius",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Ryan Rickelton",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Wiaan Mulder",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Marco Jansen",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Simon Harmer",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Kagiso Rabada",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Anrich Nortje",
+      "bowl",
+      1,
       0
      ],
      [
@@ -617,32 +522,8 @@
       0
      ],
      [
-      "Simon Harmer",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Marco Jansen",
-      "all",
-      0,
-      0
-     ],
-     [
       "Keshav Maharaj",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Aiden Markram",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Wiaan Mulder",
-      "all",
       0,
       0
      ],
@@ -651,96 +532,78 @@
       "bowl",
       0,
       0
-     ],
-     [
-      "Anrich Nortje",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lhuan-dre Pretorius",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Kagiso Rabada",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Ryan Rickelton",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Zubayr Hamza",
-      "bat",
-      0,
-      0
      ]
     ],
     "England": [
      [
-      "Joe Root",
+      "Emilio Gay",
       "bat",
-      0,
-      1
-     ],
-     [
-      "Jofra Archer",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Gus Atkinson",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Sonny Baker",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Harry Brook",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Sam Cook",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Jordan Cox",
-      "wk",
-      0,
+      1,
       0
      ],
      [
       "Ben Duckett",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Emilio Gay",
+      "Asa Tribe",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Joe Root",
+      "bat",
+      1,
+      1
+     ],
+     [
+      "Harry Brook",
+      "bat",
+      1,
       0
      ],
      [
       "Dan Lawrence",
       "bat",
+      1,
+      0
+     ],
+     [
+      "Jordan Cox",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Gus Atkinson",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Ollie Robinson",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Jofra Archer",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Sonny Baker",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Sam Cook",
+      "bowl",
       0,
       0
      ],
@@ -753,12 +616,6 @@
      [
       "Liam Patterson-White",
       "all",
-      0,
-      0
-     ],
-     [
-      "Ollie Robinson",
-      "bowl",
       0,
       0
      ],
