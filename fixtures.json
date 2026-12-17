@@ -1,5 +1,5 @@
 {
- "at": 1797504905065,
+ "at": 1797530012728,
  "list": [
   {
    "id": "espn-1525667",
@@ -434,7 +434,7 @@
    "b": "England",
    "start": 1797494400000,
    "venue": "The Wanderers Stadium, Johannesburg",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "South Africa": [
      [
@@ -584,13 +584,13 @@
       0
      ],
      [
-      "Ollie Robinson",
+      "Jofra Archer",
       "bowl",
       1,
       0
      ],
      [
-      "Jofra Archer",
+      "Ollie Robinson",
       "bowl",
       1,
       0
@@ -641,178 +641,202 @@
    "sq": {
     "Nepal": [
      [
-      "Sandeep Lamichhane",
-      "bowl",
-      0,
-      1
-     ],
-     [
       "Aasif Sheikh",
       "wk",
-      0,
+      1,
       0
      ],
      [
       "Abhishesh Gautam",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Dipendra Singh Airee",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Basir Ahamad",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Kushal Bhurtel",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Gulsan Jha",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Karan KC",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Dev Khanal",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Arjun Kumal",
       "bat",
-      0,
+      1,
       0
+     ],
+     [
+      "Sandeep Lamichhane",
+      "bowl",
+      1,
+      1
      ],
      [
       "Ishan Pandey",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Rohit Paudel",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Lalit Rajbanshi",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Rashid Khan",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Nandan Yadav",
       "bowl",
-      0,
+      1,
       0
      ]
     ],
     "Namibia": [
      [
-      "Gerhard Erasmus",
-      "all",
-      0,
-      1
-     ],
-     [
       "Jan Balt",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Jack Brassell",
       "bowl",
-      0,
+      1,
       0
+     ],
+     [
+      "Gerhard Erasmus",
+      "all",
+      1,
+      1
      ],
      [
       "Jan Frylinck",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Zane Green",
       "wk",
-      0,
+      1,
       0
      ],
      [
       "Max Heingo",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Malan Kruger",
       "bat",
-      0,
+      1,
       0
      ],
      [
-      "Willem Myburgh",
-      "all",
-      0,
+      "Woutie Niehaus",
+      "bat",
+      1,
       0
      ],
      [
       "Bernard Scholtz",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Tim Short",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "JJ Smit",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Waldo Smith",
+      "all",
+      1,
       0
      ],
      [
       "Louren Steenkamp",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Ruben Trumpelmann",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Michael van Lingen",
       "bat",
+      1,
+      0
+     ],
+     [
+      "Rudi van Vuuren",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Alexander Busing-Volschenk",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Willem Myburgh",
+      "all",
       0,
       0
      ]
