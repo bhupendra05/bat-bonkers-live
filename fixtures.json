@@ -1,5 +1,5 @@
 {
- "at": 1797557287619,
+ "at": 1797581190563,
  "list": [
   {
    "id": "cur-SouthAfrica-Bangladesh-20261210",
@@ -224,17 +224,17 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "Australia": [
      [
-      "Travis Head",
+      "Matt Renshaw",
       "bat",
       1,
       0
      ],
      [
-      "Matt Renshaw",
+      "Travis Head",
       "bat",
       1,
       0
@@ -433,7 +433,7 @@
    "b": "England",
    "start": 1797494400000,
    "venue": "The Wanderers Stadium, Johannesburg",
-   "status": "Stumps",
+   "status": "Live",
    "sq": {
     "South Africa": [
      [
@@ -636,9 +636,15 @@
    "b": "Namibia",
    "start": 1797563700000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "Nepal": [
+     [
+      "Kushal Bhurtel",
+      "bat",
+      1,
+      0
+     ],
      [
       "Aasif Sheikh",
       "wk",
@@ -646,8 +652,14 @@
       0
      ],
      [
-      "Abhishesh Gautam",
-      "bowl",
+      "Dev Khanal",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Rohit Paudel",
+      "all",
       1,
       0
      ],
@@ -664,8 +676,8 @@
       0
      ],
      [
-      "Kushal Bhurtel",
-      "bat",
+      "Rashid Khan",
+      "all",
       1,
       0
      ],
@@ -682,34 +694,10 @@
       0
      ],
      [
-      "Dev Khanal",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Arjun Kumal",
-      "bat",
-      1,
-      0
-     ],
-     [
       "Sandeep Lamichhane",
       "bowl",
       1,
       1
-     ],
-     [
-      "Ishan Pandey",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Rohit Paudel",
-      "all",
-      1,
-      0
      ],
      [
       "Lalit Rajbanshi",
@@ -718,87 +706,33 @@
       0
      ],
      [
-      "Rashid Khan",
+      "Abhishesh Gautam",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Arjun Kumal",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Ishan Pandey",
       "all",
-      1,
+      0,
       0
      ],
      [
       "Nandan Yadav",
       "bowl",
-      1,
+      0,
       0
      ]
     ],
     "Namibia": [
      [
-      "Jan Balt",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jack Brassell",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Gerhard Erasmus",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Jan Frylinck",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Zane Green",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Max Heingo",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Malan Kruger",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Woutie Niehaus",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Bernard Scholtz",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Tim Short",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "JJ Smit",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Waldo Smith",
+      "Alexander Busing-Volschenk",
       "all",
       1,
       0
@@ -810,32 +744,80 @@
       0
      ],
      [
-      "Ruben Trumpelmann",
+      "Jan Frylinck",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Gerhard Erasmus",
+      "all",
+      1,
+      1
+     ],
+     [
+      "Zane Green",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Malan Kruger",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "JJ Smit",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Jan Balt",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Tim Short",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Bernard Scholtz",
       "bowl",
       1,
       0
      ],
      [
-      "Michael van Lingen",
-      "bat",
+      "Jack Brassell",
+      "bowl",
       1,
       0
      ],
      [
-      "Rudi van Vuuren",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Alexander Busing-Volschenk",
-      "all",
-      1,
+      "Max Heingo",
+      "bowl",
+      0,
       0
      ],
      [
       "Willem Myburgh",
       "all",
+      0,
+      0
+     ],
+     [
+      "Ruben Trumpelmann",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Michael van Lingen",
+      "bat",
       0,
       0
      ]
