@@ -1,16 +1,15 @@
 {
- "at": 1797544746000,
+ "at": 1797557287619,
  "list": [
   {
-   "id": "espn-1525667",
+   "id": "cur-SouthAfrica-Bangladesh-20261210",
    "name": "South Africa vs Bangladesh, 1st T20I",
-   "series": "Bangladesh tour of South Africa 2026/27 · 1st T20I",
+   "series": "Bangladesh tour of South Africa 2026 · 1st T20I",
    "fmt": "t20",
    "a": "South Africa",
    "b": "Bangladesh",
    "start": 1796918400000,
-   "venue": "Diamond Oval, Kimberley",
-   "status": "Result"
+   "venue": "De Beers Diamond Oval, Kimberley"
   },
   {
    "id": "espn-1561113",
@@ -225,7 +224,7 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Stumps",
+   "status": "Live",
    "sq": {
     "Australia": [
      [
