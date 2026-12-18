@@ -1,5 +1,5 @@
 {
- "at": 1797581190563,
+ "at": 1797605842512,
  "list": [
   {
    "id": "cur-SouthAfrica-Bangladesh-20261210",
@@ -636,7 +636,7 @@
    "b": "Namibia",
    "start": 1797563700000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "Nepal": [
      [
@@ -704,30 +704,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Abhishesh Gautam",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Arjun Kumal",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Ishan Pandey",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Nandan Yadav",
-      "bowl",
-      0,
-      0
      ]
     ],
     "Namibia": [
@@ -756,14 +732,14 @@
       1
      ],
      [
-      "Zane Green",
-      "wk",
+      "Malan Kruger",
+      "bat",
       1,
       0
      ],
      [
-      "Malan Kruger",
-      "bat",
+      "Zane Green",
+      "wk",
       1,
       0
      ],
@@ -795,30 +771,6 @@
       "Jack Brassell",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Max Heingo",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Willem Myburgh",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Ruben Trumpelmann",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Michael van Lingen",
-      "bat",
-      0,
       0
      ]
     ]
