@@ -1,16 +1,6 @@
 {
- "at": 1797605842512,
+ "at": 1797625771840,
  "list": [
-  {
-   "id": "cur-SouthAfrica-Bangladesh-20261210",
-   "name": "South Africa vs Bangladesh, 1st T20I",
-   "series": "Bangladesh tour of South Africa 2026 · 1st T20I",
-   "fmt": "t20",
-   "a": "South Africa",
-   "b": "Bangladesh",
-   "start": 1796918400000,
-   "venue": "De Beers Diamond Oval, Kimberley"
-  },
   {
    "id": "espn-1561113",
    "name": "Canada vs Namibia, 14th Match",
@@ -433,7 +423,7 @@
    "b": "England",
    "start": 1797494400000,
    "venue": "The Wanderers Stadium, Johannesburg",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "South Africa": [
      [
