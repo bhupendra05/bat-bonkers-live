@@ -1,5 +1,5 @@
 {
- "at": 1797666486555,
+ "at": 1797689042061,
  "list": [
   {
    "id": "espn-1561113",
@@ -65,145 +65,7 @@
    "b": "Sri Lanka",
    "start": 1797409800000,
    "venue": "M.Chinnaswamy Stadium, Bengaluru",
-   "status": "Result",
-   "sq": {
-    "India": [
-     [
-      "Rohit Sharma",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Shubman Gill",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Virat Kohli",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Ishan Kishan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "KL Rahul",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Washington Sundar",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nitish Kumar Reddy",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Ravindra Jadeja",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Gurnoor Brar",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Mohammed Siraj",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Jasprit Bumrah",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Sri Lanka": [
-     [
-      "Pathum Nissanka",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Avishka Fernando",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Kusal Mendis",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Pavan Rathnayake",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Janith Liyanage",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dasun Shanaka",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Wanindu Hasaranga",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dunith Wellalage",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dushmantha Chameera",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Asitha Fernando",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dilshan Madushanka",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1528712",
@@ -214,7 +76,7 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "Australia": [
      [
@@ -423,7 +285,7 @@
    "b": "England",
    "start": 1797494400000,
    "venue": "The Wanderers Stadium, Johannesburg",
-   "status": "Stumps",
+   "status": "Live",
    "sq": {
     "South Africa": [
      [
@@ -775,29 +637,77 @@
    "b": "Sri Lanka",
    "start": 1797669000000,
    "venue": "Narendra Modi Stadium, Motera, Ahmedabad",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "India": [
      [
+      "Rohit Sharma",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Shubman Gill",
       "bat",
-      0,
+      1,
       1
+     ],
+     [
+      "Virat Kohli",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Ishan Kishan",
+      "wk",
+      1,
+      0
      ],
      [
       "KL Rahul",
       "wk",
-      0,
+      1,
       0
      ],
      [
-      "Arshdeep Singh",
+      "Ravindra Jadeja",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nitish Kumar Reddy",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Washington Sundar",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Gurnoor Brar",
       "bowl",
-      0,
+      1,
+      0
+     ],
+     [
+      "Mohammed Siraj",
+      "bowl",
+      1,
       0
      ],
      [
       "Jasprit Bumrah",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Arshdeep Singh",
       "bowl",
       0,
       0
@@ -809,31 +719,7 @@
       0
      ],
      [
-      "Gurnoor Brar",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Ishan Kishan",
-      "wk",
-      0,
-      0
-     ],
-     [
       "Shreyas Iyer",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Ravindra Jadeja",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Virat Kohli",
       "bat",
       0,
       0
@@ -843,54 +729,78 @@
       "bowl",
       0,
       0
-     ],
-     [
-      "Mohammed Siraj",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nitish Kumar Reddy",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Rohit Sharma",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Washington Sundar",
-      "all",
-      0,
-      0
      ]
     ],
     "Sri Lanka": [
      [
+      "Pathum Nissanka",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      1,
+      0
+     ],
+     [
       "Kusal Mendis",
       "wk",
-      0,
+      1,
       1
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Wanindu Hasaranga",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      1,
+      0
      ],
      [
       "Dushmantha Chameera",
       "bowl",
-      0,
-      0
-     ],
-     [
-      "Sonal Dinusha",
-      "all",
-      0,
+      1,
       0
      ],
      [
       "Asitha Fernando",
       "bowl",
+      1,
+      0
+     ],
+     [
+      "Dilshan Madushanka",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
       0,
       0
      ],
@@ -901,61 +811,13 @@
       0
      ],
      [
-      "Wanindu Hasaranga",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Janith Liyanage",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Dilshan Madushanka",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Eshan Malinga",
       "bowl",
       0,
       0
      ],
      [
-      "Kamindu Mendis",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Pathum Nissanka",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Pavan Rathnayake",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Dasun Shanaka",
-      "all",
-      0,
-      0
-     ],
-     [
       "Maheesh Theekshana",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Dunith Wellalage",
       "bowl",
       0,
       0
