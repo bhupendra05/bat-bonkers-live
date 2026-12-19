@@ -1,5 +1,5 @@
 {
- "at": 1797689042061,
+ "at": 1797704449816,
  "list": [
   {
    "id": "espn-1561113",
@@ -285,7 +285,7 @@
    "b": "England",
    "start": 1797494400000,
    "venue": "The Wanderers Stadium, Johannesburg",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "South Africa": [
      [
@@ -637,7 +637,7 @@
    "b": "Sri Lanka",
    "start": 1797669000000,
    "venue": "Narendra Modi Stadium, Motera, Ahmedabad",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "India": [
      [
@@ -660,7 +660,7 @@
      ],
      [
       "Ishan Kishan",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -704,30 +704,6 @@
       "Jasprit Bumrah",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Arshdeep Singh",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Ruturaj Gaikwad",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Shreyas Iyer",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kuldeep Yadav",
-      "bowl",
-      0,
       0
      ]
     ],
@@ -796,30 +772,6 @@
       "Dilshan Madushanka",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Sonal Dinusha",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Avishka Fernando",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Eshan Malinga",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Maheesh Theekshana",
-      "bowl",
-      0,
       0
      ]
     ]
