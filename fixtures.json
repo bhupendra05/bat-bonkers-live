@@ -1,5 +1,5 @@
 {
- "at": 1797742236805,
+ "at": 1797768092284,
  "list": [
   {
    "id": "espn-1529235",
@@ -54,7 +54,7 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Live"
+   "status": "Stumps"
   },
   {
    "id": "espn-1525671",
@@ -65,199 +65,7 @@
    "b": "England",
    "start": 1797494400000,
    "venue": "The Wanderers Stadium, Johannesburg",
-   "status": "Stumps",
-   "sq": {
-    "South Africa": [
-     [
-      "Aiden Markram",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Marques Ackerman",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Zubayr Hamza",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Temba Bavuma",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Lhuan-dre Pretorius",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Ryan Rickelton",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Wiaan Mulder",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Marco Jansen",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Simon Harmer",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Kagiso Rabada",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Anrich Nortje",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "David Bedingham",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Corbin Bosch",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Tony de Zorzi",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Keshav Maharaj",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lungi Ngidi",
-      "bowl",
-      0,
-      0
-     ]
-    ],
-    "England": [
-     [
-      "Emilio Gay",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Ben Duckett",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Asa Tribe",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Joe Root",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Harry Brook",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Dan Lawrence",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jordan Cox",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Gus Atkinson",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Jofra Archer",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Ollie Robinson",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Sonny Baker",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Sam Cook",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Ben McKinney",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Liam Patterson-White",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Jamie Smith",
-      "wk",
-      0,
-      0
-     ]
-    ]
-   }
+   "status": "Live"
   },
   {
    "id": "espn-1561122",
