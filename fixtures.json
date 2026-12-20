@@ -1,28 +1,6 @@
 {
- "at": 1797721099139,
+ "at": 1797742236805,
  "list": [
-  {
-   "id": "espn-1561113",
-   "name": "Canada vs Namibia, 14th Match",
-   "series": "ICC Cricket World Cup Qualifier Play-off · 14th Match",
-   "fmt": "odi",
-   "a": "Canada",
-   "b": "Namibia",
-   "start": 1797045300000,
-   "venue": "Mulpani Cricket Ground",
-   "status": "Result"
-  },
-  {
-   "id": "espn-1525668",
-   "name": "South Africa vs Bangladesh, 2nd T20I",
-   "series": "Bangladesh tour of South Africa 2026/27 · 2nd T20I",
-   "fmt": "t20",
-   "a": "South Africa",
-   "b": "Bangladesh",
-   "start": 1797091200000,
-   "venue": "Willowmoore Park, Benoni",
-   "status": "No result"
-  },
   {
    "id": "espn-1529235",
    "name": "India vs Sri Lanka, 1st ODI",
@@ -76,205 +54,7 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Stumps",
-   "sq": {
-    "Australia": [
-     [
-      "Matt Renshaw",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Travis Head",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jack Clayton",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Steven Smith",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Cameron Green",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Josh Inglis",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Alex Carey",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Michael Neser",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Mitchell Starc",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Scott Boland",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Mitchell Swepson",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Pat Cummins",
-      "bowl",
-      0,
-      1
-     ],
-     [
-      "Josh Hazlewood",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Matthew Kuhnemann",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Jake Weatherald",
-      "bat",
-      0,
-      0
-     ]
-    ],
-    "New Zealand": [
-     [
-      "Tom Latham",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Devon Conway",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Henry Nicholls",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Rachin Ravindra",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Daryl Mitchell",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tom Blundell",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Glenn Phillips",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nathan Smith",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Jacob Duffy",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Matthew Fisher",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Michael Rae",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dean Foxcroft",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Matt Henry",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Kyle Jamieson",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Will O’Rourke",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Ajaz Patel",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Will Young",
-      "bat",
-      0,
-      0
-     ]
-    ]
-   }
+   "status": "Live"
   },
   {
    "id": "espn-1525671",
@@ -2419,6 +2199,17 @@
    "b": "Sri Lanka",
    "start": 1800050400000,
    "venue": "McLean Park, Napier",
+   "status": "Scheduled"
+  },
+  {
+   "id": "espn-1539445",
+   "name": "New Zealand vs Sri Lanka, 2nd ODI",
+   "series": "Sri Lanka tour of New Zealand 2026/27 · 2nd ODI",
+   "fmt": "odi",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "start": 1800309600000,
+   "venue": "Basin Reserve, Wellington",
    "status": "Scheduled"
   },
   {
