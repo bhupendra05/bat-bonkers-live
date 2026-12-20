@@ -1,5 +1,5 @@
 {
- "at": 1797768092284,
+ "at": 1797786924546,
  "list": [
   {
    "id": "espn-1529235",
@@ -65,7 +65,7 @@
    "b": "England",
    "start": 1797494400000,
    "venue": "The Wanderers Stadium, Johannesburg",
-   "status": "Live"
+   "status": "Result"
   },
   {
    "id": "espn-1561122",
@@ -378,185 +378,191 @@
    "sq": {
     "Canada": [
      [
-      "Hamza Tariq",
-      "wk",
-      0,
-      1
-     ],
-     [
       "Aaditya Varadarajan",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Toby Albert",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Ali Nadeem",
       "wk",
-      0,
+      1,
       0
      ],
      [
       "Warren Campbell",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Samit Gohel",
       "bat",
-      0,
+      1,
       0
+     ],
+     [
+      "Hamza Tariq",
+      "wk",
+      1,
+      1
      ],
      [
       "Kaleem Sana",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Nicholas Kirton",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Akhil Kumar",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Saad Bin Zafar",
+      "all",
+      1,
       0
      ],
      [
       "Yuvraaj Samra",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Sheel Patel",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Shivam Sharma",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Sukhjinder Singh",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Harsh Thaker",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Zahid Shirzad",
       "bowl",
-      0,
+      1,
       0
      ]
     ],
     "Uganda": [
      [
-      "Riazat Ali Shah",
-      "all",
-      0,
-      1
-     ],
-     [
       "Joseph Baguma",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Bilal Hassan",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Cosmas Kyewuta",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Juma Miyagi",
       "bowl",
-      0,
+      1,
       0
      ],
      [
       "Charles Musemez",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Matthew Musinguzi",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Dinesh Nakrani",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Robinson Obuya",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Olipa Gerald",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Sarvesh Patil",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Raghav Dhawan",
       "bat",
-      0,
+      1,
       0
      ],
      [
       "Alpesh Ramjani",
       "all",
-      0,
+      1,
       0
+     ],
+     [
+      "Riazat Ali Shah",
+      "all",
+      1,
+      1
      ],
      [
       "Sumeet Verma",
       "all",
-      0,
+      1,
       0
      ],
      [
       "Kenneth Waiswa",
       "all",
-      0,
+      1,
       0
      ]
     ]
