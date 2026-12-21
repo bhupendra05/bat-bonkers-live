@@ -1,16 +1,6 @@
 {
- "at": 1797842816177,
+ "at": 1797882433539,
  "list": [
-  {
-   "id": "cur-SouthAfrica-Bangladesh-20261213",
-   "name": "South Africa vs Bangladesh, 3rd T20I",
-   "series": "Bangladesh tour of South Africa 2026 · 3rd T20I",
-   "fmt": "t20",
-   "a": "South Africa",
-   "b": "Bangladesh",
-   "start": 1797177600000,
-   "venue": "SuperSport Park, Centurion"
-  },
   {
    "id": "espn-1561116",
    "name": "Nepal vs Canada, 17th Match",
@@ -224,7 +214,7 @@
    "b": "Uganda",
    "start": 1797822900000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "Canada": [
      [
@@ -241,7 +231,7 @@
      ],
      [
       "Ali Nadeem",
-      "wk",
+      "bat",
       1,
       0
      ],
@@ -292,30 +282,6 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Aaditya Varadarajan",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Samit Gohel",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Akhil Kumar",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Harsh Thaker",
-      "all",
-      0,
-      0
      ]
     ],
     "Uganda": [
@@ -333,7 +299,7 @@
      ],
      [
       "Charles Musemez",
-      "bat",
+      "wk",
       1,
       0
      ],
@@ -383,30 +349,6 @@
       "Matthew Musinguzi",
       "bat",
       1,
-      0
-     ],
-     [
-      "Cosmas Kyewuta",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Robinson Obuya",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Sarvesh Patil",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Kenneth Waiswa",
-      "all",
-      0,
       0
      ]
     ]
