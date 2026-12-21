@@ -1,5 +1,5 @@
 {
- "at": 1797815588469,
+ "at": 1797842816177,
  "list": [
   {
    "id": "cur-SouthAfrica-Bangladesh-20261213",
@@ -42,7 +42,7 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Live"
+   "status": "Result"
   },
   {
    "id": "espn-1525671",
@@ -64,145 +64,7 @@
    "b": "Namibia",
    "start": 1797563700000,
    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Result",
-   "sq": {
-    "Nepal": [
-     [
-      "Kushal Bhurtel",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Aasif Sheikh",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Dev Khanal",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Rohit Paudel",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dipendra Singh Airee",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Basir Ahamad",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Rashid Khan",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Gulsan Jha",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Karan KC",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Sandeep Lamichhane",
-      "bowl",
-      1,
-      1
-     ],
-     [
-      "Lalit Rajbanshi",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Namibia": [
-     [
-      "Alexander Busing-Volschenk",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Louren Steenkamp",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Jan Frylinck",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Gerhard Erasmus",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Malan Kruger",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Zane Green",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "JJ Smit",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Jan Balt",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Tim Short",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Bernard Scholtz",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Jack Brassell",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1529237",
@@ -362,11 +224,11 @@
    "b": "Uganda",
    "start": 1797822900000,
    "venue": "Mulpani Cricket Ground",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "Canada": [
      [
-      "Aaditya Varadarajan",
+      "Yuvraaj Samra",
       "bat",
       1,
       0
@@ -384,28 +246,10 @@
       0
      ],
      [
-      "Warren Campbell",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Samit Gohel",
-      "bat",
-      1,
-      0
-     ],
-     [
       "Hamza Tariq",
       "wk",
       1,
       1
-     ],
-     [
-      "Kaleem Sana",
-      "bowl",
-      1,
-      0
      ],
      [
       "Nicholas Kirton",
@@ -414,25 +258,7 @@
       0
      ],
      [
-      "Akhil Kumar",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Saad Bin Zafar",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Yuvraaj Samra",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sheel Patel",
+      "Warren Campbell",
       "bat",
       1,
       0
@@ -444,14 +270,20 @@
       0
      ],
      [
-      "Sukhjinder Singh",
+      "Sheel Patel",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Kaleem Sana",
       "bowl",
       1,
       0
      ],
      [
-      "Harsh Thaker",
-      "all",
+      "Sukhjinder Singh",
+      "bowl",
       1,
       0
      ],
@@ -460,24 +292,36 @@
       "bowl",
       1,
       0
+     ],
+     [
+      "Aaditya Varadarajan",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Samit Gohel",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Akhil Kumar",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Harsh Thaker",
+      "all",
+      0,
+      0
      ]
     ],
     "Uganda": [
      [
-      "Joseph Baguma",
+      "Raghav Dhawan",
       "bat",
-      1,
-      0
-     ],
-     [
-      "Bilal Hassan",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Cosmas Kyewuta",
-      "bowl",
       1,
       0
      ],
@@ -494,20 +338,8 @@
       0
      ],
      [
-      "Matthew Musinguzi",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Dinesh Nakrani",
+      "Sumeet Verma",
       "all",
-      1,
-      0
-     ],
-     [
-      "Robinson Obuya",
-      "bat",
       1,
       0
      ],
@@ -518,16 +350,10 @@
       0
      ],
      [
-      "Sarvesh Patil",
-      "bat",
+      "Riazat Ali Shah",
+      "all",
       1,
-      0
-     ],
-     [
-      "Raghav Dhawan",
-      "bat",
-      1,
-      0
+      1
      ],
      [
       "Alpesh Ramjani",
@@ -536,21 +362,51 @@
       0
      ],
      [
-      "Riazat Ali Shah",
-      "all",
-      1,
-      1
-     ],
-     [
-      "Sumeet Verma",
+      "Dinesh Nakrani",
       "all",
       1,
       0
      ],
      [
+      "Joseph Baguma",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Bilal Hassan",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Matthew Musinguzi",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Cosmas Kyewuta",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Robinson Obuya",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Sarvesh Patil",
+      "bat",
+      0,
+      0
+     ],
+     [
       "Kenneth Waiswa",
       "all",
-      1,
+      0,
       0
      ]
     ]
@@ -2012,6 +1868,17 @@
    "b": "Sri Lanka",
    "start": 1800309600000,
    "venue": "Basin Reserve, Wellington",
+   "status": "Scheduled"
+  },
+  {
+   "id": "espn-1564408",
+   "name": "Pakistan vs Ireland, 1st ODI",
+   "series": "Ireland tour of Pakistan 2026/27 · 1st ODI",
+   "fmt": "odi",
+   "a": "Pakistan",
+   "b": "Ireland",
+   "start": 1800419400000,
+   "venue": "Gaddafi Stadium, Lahore",
    "status": "Scheduled"
   },
   {
