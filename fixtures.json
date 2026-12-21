@@ -1,27 +1,15 @@
 {
- "at": 1797802178065,
+ "at": 1797815588469,
  "list": [
   {
-   "id": "espn-1529235",
-   "name": "India vs Sri Lanka, 1st ODI",
-   "series": "Sri Lanka tour of India 2026/27 · 1st ODI",
-   "fmt": "odi",
-   "a": "India",
-   "b": "Sri Lanka",
-   "start": 1797150600000,
-   "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
-   "status": "Result"
-  },
-  {
-   "id": "espn-1525669",
+   "id": "cur-SouthAfrica-Bangladesh-20261213",
    "name": "South Africa vs Bangladesh, 3rd T20I",
-   "series": "Bangladesh tour of South Africa 2026/27 · 3rd T20I",
+   "series": "Bangladesh tour of South Africa 2026 · 3rd T20I",
    "fmt": "t20",
    "a": "South Africa",
    "b": "Bangladesh",
    "start": 1797177600000,
-   "venue": "SuperSport Park, Centurion",
-   "status": "No result"
+   "venue": "SuperSport Park, Centurion"
   },
   {
    "id": "espn-1561116",
@@ -54,7 +42,7 @@
    "b": "New Zealand",
    "start": 1797467400000,
    "venue": "Adelaide Oval",
-   "status": "Stumps"
+   "status": "Live"
   },
   {
    "id": "espn-1525671",
