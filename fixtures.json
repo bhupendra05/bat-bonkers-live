@@ -1,5 +1,5 @@
 {
- "at": 1797905111060,
+ "at": 1797929217873,
  "list": [
   {
    "id": "espn-1529236",
@@ -54,145 +54,7 @@
    "b": "Sri Lanka",
    "start": 1797669000000,
    "venue": "Narendra Modi Stadium, Motera, Ahmedabad",
-   "status": "Result",
-   "sq": {
-    "India": [
-     [
-      "Rohit Sharma",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Shubman Gill",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Virat Kohli",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Ishan Kishan",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "KL Rahul",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Ravindra Jadeja",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Nitish Kumar Reddy",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Washington Sundar",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Gurnoor Brar",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Mohammed Siraj",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Jasprit Bumrah",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Sri Lanka": [
-     [
-      "Pathum Nissanka",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Kamindu Mendis",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Kusal Mendis",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Pavan Rathnayake",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Janith Liyanage",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dasun Shanaka",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Wanindu Hasaranga",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dunith Wellalage",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dushmantha Chameera",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Asitha Fernando",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Dilshan Madushanka",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1561127",
@@ -908,12 +770,6 @@
       0
      ],
      [
-      "Ajaz Patel",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Glenn Phillips",
       "all",
       0,
@@ -927,6 +783,12 @@
      ],
      [
       "Rachin Ravindra",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Mitchell Santner",
       "all",
       0,
       0
@@ -1813,14 +1675,15 @@
    "status": "Scheduled"
   },
   {
-   "id": "cur-India-Australia-20270121",
+   "id": "espn-1529244",
    "name": "India vs Australia, 1st Test",
-   "series": "Australia tour of India 2027 (Border-Gavaskar Trophy) · 1st Test",
+   "series": "Australia tour of India 2026/27 · 1st Test",
    "fmt": "test",
    "a": "India",
    "b": "Australia",
    "start": 1800504000000,
-   "venue": "Vidarbha Cricket Association Stadium, Nagpur"
+   "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+   "status": "Scheduled"
   },
   {
    "id": "cur-India-Australia-20270129",
