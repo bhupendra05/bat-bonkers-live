@@ -1,5 +1,5 @@
 {
- "at": 1797929217873,
+ "at": 1797960676291,
  "list": [
   {
    "id": "espn-1529236",
@@ -214,189 +214,141 @@
    "b": "Sri Lanka",
    "start": 1797946200000,
    "venue": "Niranjan Shah Stadium, Rajkot",
-   "status": "Scheduled",
+   "status": "Result",
    "sq": {
     "India": [
      [
-      "Shreyas Iyer",
+      "Vaibhav Sooryavanshi",
       "bat",
-      0,
-      1
-     ],
-     [
-      "Tilak Varma",
-      "all",
-      0,
+      1,
       0
      ],
      [
       "Abhishek Sharma",
       "all",
-      0,
-      0
-     ],
-     [
-      "Arshdeep Singh",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Shivam Dube",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Gurnoor Brar",
-      "bowl",
-      0,
+      1,
       0
      ],
      [
       "Ishan Kishan",
       "wk",
-      0,
+      1,
       0
      ],
      [
-      "Mohammed Siraj",
-      "bowl",
-      0,
+      "Shreyas Iyer",
+      "bat",
+      1,
+      1
+     ],
+     [
+      "Tilak Varma",
+      "all",
+      1,
       0
      ],
      [
       "Naman Dhir",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Shivam Dube",
+      "all",
+      1,
       0
      ],
      [
       "Axar Patel",
       "all",
-      0,
-      0
-     ],
-     [
-      "Prabhsimran Singh",
-      "wk",
-      0,
+      1,
       0
      ],
      [
       "Prince Yadav",
       "bowl",
-      0,
+      1,
       0
      ],
      [
-      "Shahbaz Ahmed",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Vaibhav Sooryavanshi",
-      "bat",
-      0,
+      "Arshdeep Singh",
+      "bowl",
+      1,
       0
      ],
      [
       "Varun Chakravarthy",
       "bowl",
-      0,
+      1,
       0
      ]
     ],
     "Sri Lanka": [
      [
-      "Kusal Mendis",
-      "wk",
-      0,
-      1
-     ],
-     [
-      "Dushmantha Chameera",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Binura Fernando",
-      "bowl",
-      0,
+      "Pathum Nissanka",
+      "bat",
+      1,
       0
      ],
      [
       "Lahiru Udara",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Kusal Mendis",
       "wk",
-      0,
-      0
-     ],
-     [
-      "Janith Liyanage",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Eshan Malinga",
-      "bowl",
-      0,
-      0
+      1,
+      1
      ],
      [
       "Kamindu Mendis",
       "all",
-      0,
-      0
-     ],
-     [
-      "Pathum Nissanka",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Tharindu Ratnayake",
-      "all",
-      0,
+      1,
       0
      ],
      [
       "Dasun Shanaka",
       "all",
-      0,
+      1,
       0
      ],
      [
-      "Sineth Jayawardena",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Maheesh Theekshana",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nuwan Thushara",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Vijayakanth Viyaskanth",
-      "bowl",
-      0,
+      "Janith Liyanage",
+      "all",
+      1,
       0
      ],
      [
       "Chamindu Wickramasinghe",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Tharindu Ratnayake",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Maheesh Theekshana",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Nuwan Thushara",
+      "bowl",
+      1,
       0
      ]
     ]
@@ -1570,12 +1522,6 @@
       0
      ],
      [
-      "Ajaz Patel",
-      "bowl",
-      0,
-      0
-     ],
-     [
       "Glenn Phillips",
       "all",
       0,
@@ -1589,6 +1535,12 @@
      ],
      [
       "Rachin Ravindra",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Mitchell Santner",
       "all",
       0,
       0
