@@ -1,5 +1,5 @@
 {
- "at": 1797980337716,
+ "at": 1798005108622,
  "list": [
   {
    "id": "espn-1529236",
@@ -1635,6 +1635,28 @@
    "b": "Australia",
    "start": 1800504000000,
    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+   "status": "Scheduled"
+  },
+  {
+   "id": "espn-1539446",
+   "name": "New Zealand vs Sri Lanka, 3rd ODI",
+   "series": "Sri Lanka tour of New Zealand 2026/27 · 3rd ODI",
+   "fmt": "odi",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "start": 1800568800000,
+   "venue": "University Oval, Dunedin",
+   "status": "Scheduled"
+  },
+  {
+   "id": "espn-1564409",
+   "name": "Pakistan vs Ireland, 2nd ODI",
+   "series": "Ireland tour of Pakistan 2026/27 · 2nd ODI",
+   "fmt": "odi",
+   "a": "Pakistan",
+   "b": "Ireland",
+   "start": 1800592200000,
+   "venue": "Gaddafi Stadium, Lahore",
    "status": "Scheduled"
   },
   {
