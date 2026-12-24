@@ -1,5 +1,5 @@
 {
- "at": 1798119771683,
+ "at": 1798142201591,
  "list": [
   {
    "id": "espn-1528712",
@@ -214,7 +214,7 @@
    "b": "Sri Lanka",
    "start": 1798119000000,
    "venue": "Barabati Stadium, Cuttack",
-   "status": "Live",
+   "status": "Result",
    "sq": {
     "India": [
      [
@@ -248,20 +248,26 @@
       0
      ],
      [
-      "Naman Dhir",
-      "bat",
-      1,
-      0
-     ],
-     [
       "Shivam Dube",
       "all",
       1,
       0
      ],
      [
+      "Naman Dhir",
+      "bat",
+      1,
+      0
+     ],
+     [
       "Axar Patel",
       "all",
+      1,
+      0
+     ],
+     [
+      "Prince Yadav",
+      "bowl",
       1,
       0
      ],
@@ -276,48 +282,18 @@
       "bowl",
       1,
       0
-     ],
-     [
-      "Prince Yadav",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Gurnoor Brar",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Mohammed Siraj",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Prabhsimran Singh",
-      "wk",
-      0,
-      0
-     ],
-     [
-      "Shahbaz Ahmed",
-      "all",
-      0,
-      0
      ]
     ],
     "Sri Lanka": [
      [
-      "Sineth Jayawardena",
+      "Lahiru Udara",
       "bat",
       1,
       0
      ],
      [
-      "Lahiru Udara",
-      "wk",
+      "Sineth Jayawardena",
+      "bat",
       1,
       0
      ],
@@ -358,6 +334,12 @@
       0
      ],
      [
+      "Dushmantha Chameera",
+      "bowl",
+      1,
+      0
+     ],
+     [
       "Eshan Malinga",
       "bowl",
       1,
@@ -367,36 +349,6 @@
       "Nuwan Thushara",
       "bowl",
       1,
-      0
-     ],
-     [
-      "Dushmantha Chameera",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Binura Fernando",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Pathum Nissanka",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Maheesh Theekshana",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Chamindu Wickramasinghe",
-      "all",
-      0,
       0
      ]
     ]
