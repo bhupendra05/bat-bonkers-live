@@ -1,5 +1,5 @@
 {
- "at": 1798091991536,
+ "at": 1798119771683,
  "list": [
   {
    "id": "espn-1528712",
@@ -214,48 +214,78 @@
    "b": "Sri Lanka",
    "start": 1798119000000,
    "venue": "Barabati Stadium, Cuttack",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "India": [
      [
-      "Shreyas Iyer",
+      "Vaibhav Sooryavanshi",
       "bat",
-      0,
-      1
-     ],
-     [
-      "Tilak Varma",
-      "all",
-      0,
+      1,
       0
      ],
      [
       "Abhishek Sharma",
       "all",
-      0,
-      0
-     ],
-     [
-      "Arshdeep Singh",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Shivam Dube",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Gurnoor Brar",
-      "bowl",
-      0,
+      1,
       0
      ],
      [
       "Ishan Kishan",
       "wk",
+      1,
+      0
+     ],
+     [
+      "Shreyas Iyer",
+      "bat",
+      1,
+      1
+     ],
+     [
+      "Tilak Varma",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Naman Dhir",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Shivam Dube",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Axar Patel",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Arshdeep Singh",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Varun Chakravarthy",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Prince Yadav",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Gurnoor Brar",
+      "bowl",
       0,
       0
      ],
@@ -266,26 +296,8 @@
       0
      ],
      [
-      "Naman Dhir",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Axar Patel",
-      "all",
-      0,
-      0
-     ],
-     [
       "Prabhsimran Singh",
       "wk",
-      0,
-      0
-     ],
-     [
-      "Prince Yadav",
-      "bowl",
       0,
       0
      ],
@@ -294,60 +306,78 @@
       "all",
       0,
       0
-     ],
-     [
-      "Vaibhav Sooryavanshi",
-      "bat",
-      0,
-      0
-     ],
-     [
-      "Varun Chakravarthy",
-      "bowl",
-      0,
-      0
      ]
     ],
     "Sri Lanka": [
      [
-      "Kusal Mendis",
-      "wk",
-      0,
-      1
-     ],
-     [
-      "Dushmantha Chameera",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Binura Fernando",
-      "bowl",
-      0,
+      "Sineth Jayawardena",
+      "bat",
+      1,
       0
      ],
      [
       "Lahiru Udara",
       "wk",
-      0,
+      1,
+      0
+     ],
+     [
+      "Kusal Mendis",
+      "wk",
+      1,
+      1
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      1,
       0
      ],
      [
       "Janith Liyanage",
       "all",
-      0,
+      1,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Tharindu Ratnayake",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Vijayakanth Viyaskanth",
+      "bowl",
+      1,
       0
      ],
      [
       "Eshan Malinga",
       "bowl",
-      0,
+      1,
       0
      ],
      [
-      "Kamindu Mendis",
-      "all",
+      "Nuwan Thushara",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Dushmantha Chameera",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Binura Fernando",
+      "bowl",
       0,
       0
      ],
@@ -358,37 +388,7 @@
       0
      ],
      [
-      "Tharindu Ratnayake",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Dasun Shanaka",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Sineth Jayawardena",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Maheesh Theekshana",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Nuwan Thushara",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Vijayakanth Viyaskanth",
       "bowl",
       0,
       0
@@ -782,12 +782,6 @@
       0
      ],
      [
-      "Ben McKinney",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Liam Patterson-White",
       "all",
       0,
@@ -802,6 +796,12 @@
      [
       "Jamie Smith",
       "wk",
+      0,
+      0
+     ],
+     [
+      "Asa Tribe",
+      "bat",
       0,
       0
      ]
@@ -1176,12 +1176,6 @@
       0
      ],
      [
-      "Ben McKinney",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Liam Patterson-White",
       "all",
       0,
@@ -1196,6 +1190,12 @@
      [
       "Jamie Smith",
       "wk",
+      0,
+      0
+     ],
+     [
+      "Asa Tribe",
+      "bat",
       0,
       0
      ]
