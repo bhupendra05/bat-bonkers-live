@@ -1,5 +1,5 @@
 {
- "at": 1798205753535,
+ "at": 1798227978333,
  "list": [
   {
    "id": "espn-1561122",
@@ -256,6 +256,12 @@
      ],
      [
       "Matthew Kuhnemann",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Todd Murphy",
       "bowl",
       0,
       0
@@ -588,12 +594,6 @@
      [
       "Jamie Smith",
       "wk",
-      0,
-      0
-     ],
-     [
-      "Asa Tribe",
-      "bat",
       0,
       0
      ]
