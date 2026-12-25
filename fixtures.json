@@ -1,17 +1,6 @@
 {
- "at": 1798157305311,
+ "at": 1798177826058,
  "list": [
-  {
-   "id": "espn-1528712",
-   "name": "Australia vs New Zealand, 2nd Test",
-   "series": "New Zealand tour of Australia 2026/27 · 2nd Test",
-   "fmt": "test",
-   "a": "Australia",
-   "b": "New Zealand",
-   "start": 1797467400000,
-   "venue": "Adelaide Oval",
-   "status": "Result"
-  },
   {
    "id": "espn-1525671",
    "name": "South Africa vs England, 1st Test",
@@ -1459,6 +1448,17 @@
    "a": "Pakistan",
    "b": "Ireland",
    "start": 1800592200000,
+   "venue": "Gaddafi Stadium, Lahore",
+   "status": "Scheduled"
+  },
+  {
+   "id": "espn-1564410",
+   "name": "Pakistan vs Ireland, 3rd ODI",
+   "series": "Ireland tour of Pakistan 2026/27 · 3rd ODI",
+   "fmt": "odi",
+   "a": "Pakistan",
+   "b": "Ireland",
+   "start": 1800765000000,
    "venue": "Gaddafi Stadium, Lahore",
    "status": "Scheduled"
   },
