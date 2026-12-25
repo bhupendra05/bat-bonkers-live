@@ -1,5 +1,5 @@
 {
- "at": 1798227978333,
+ "at": 1798242869494,
  "list": [
   {
    "id": "espn-1561122",
@@ -203,66 +203,78 @@
    "b": "New Zealand",
    "start": 1798241400000,
    "venue": "Melbourne Cricket Ground",
-   "status": "Scheduled",
+   "status": "Live",
    "sq": {
     "Australia": [
      [
-      "Pat Cummins",
-      "bowl",
-      0,
-      1
-     ],
-     [
-      "Scott Boland",
-      "bowl",
-      0,
+      "Travis Head",
+      "bat",
+      1,
       0
      ],
      [
-      "Alex Carey",
-      "wk",
-      0,
+      "Jake Weatherald",
+      "bat",
+      1,
       0
      ],
      [
       "Jack Clayton",
       "bat",
-      0,
+      1,
+      0
+     ],
+     [
+      "Steven Smith",
+      "bat",
+      1,
       0
      ],
      [
       "Cameron Green",
       "all",
-      0,
-      0
-     ],
-     [
-      "Josh Hazlewood",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Travis Head",
-      "bat",
-      0,
+      1,
       0
      ],
      [
       "Josh Inglis",
       "wk",
-      0,
+      1,
       0
      ],
      [
-      "Matthew Kuhnemann",
-      "bowl",
-      0,
+      "Alex Carey",
+      "wk",
+      1,
       0
+     ],
+     [
+      "Pat Cummins",
+      "bowl",
+      1,
+      1
      ],
      [
       "Todd Murphy",
       "bowl",
+      1,
+      0
+     ],
+     [
+      "Scott Boland",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Josh Hazlewood",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Sam Konstas",
+      "bat",
       0,
       0
      ],
@@ -279,12 +291,6 @@
       0
      ],
      [
-      "Steven Smith",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Mitchell Starc",
       "bowl",
       0,
@@ -295,31 +301,73 @@
       "bowl",
       0,
       0
-     ],
-     [
-      "Jake Weatherald",
-      "bat",
-      0,
-      0
      ]
     ],
     "New Zealand": [
      [
       "Tom Latham",
       "wk",
-      0,
+      1,
       1
-     ],
-     [
-      "Tom Blundell",
-      "wk",
-      0,
-      0
      ],
      [
       "Devon Conway",
       "wk",
-      0,
+      1,
+      0
+     ],
+     [
+      "Henry Nicholls",
+      "bat",
+      1,
+      0
+     ],
+     [
+      "Rachin Ravindra",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Daryl Mitchell",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Tom Blundell",
+      "wk",
+      1,
+      0
+     ],
+     [
+      "Glenn Phillips",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Nathan Smith",
+      "all",
+      1,
+      0
+     ],
+     [
+      "Kyle Jamieson",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Matt Henry",
+      "bowl",
+      1,
+      0
+     ],
+     [
+      "Michael Rae",
+      "bowl",
+      1,
       0
      ],
      [
@@ -341,61 +389,13 @@
       0
      ],
      [
-      "Matt Henry",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Kyle Jamieson",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Daryl Mitchell",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Henry Nicholls",
-      "bat",
-      0,
-      0
-     ],
-     [
       "Will O’Rourke",
       "bowl",
       0,
       0
      ],
      [
-      "Glenn Phillips",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Michael Rae",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Rachin Ravindra",
-      "all",
-      0,
-      0
-     ],
-     [
       "Mitchell Santner",
-      "all",
-      0,
-      0
-     ],
-     [
-      "Nathan Smith",
       "all",
       0,
       0
