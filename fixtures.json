@@ -1,5 +1,5 @@
 {
- "at": 1798289563708,
+ "at": 1798310924233,
  "list": [
   {
    "id": "espn-1529237",
@@ -407,7 +407,7 @@
    "b": "England",
    "start": 1798272000000,
    "venue": "SuperSport Park, Centurion",
-   "status": "Tea",
+   "status": "Stumps",
    "sq": {
     "South Africa": [
      [
@@ -490,12 +490,6 @@
      ],
      [
       "Keshav Maharaj",
-      "bowl",
-      0,
-      0
-     ],
-     [
-      "Lungi Ngidi",
       "bowl",
       0,
       0
@@ -865,13 +859,13 @@
       0
      ],
      [
-      "Lungi Ngidi",
+      "Anrich Nortje",
       "bowl",
       0,
       0
      ],
      [
-      "Anrich Nortje",
+      "Dane Paterson",
       "bowl",
       0,
       0
