@@ -1,17 +1,6 @@
 {
- "at": 1798242869494,
+ "at": 1798263833528,
  "list": [
-  {
-   "id": "espn-1561122",
-   "name": "Nepal vs Namibia, 23rd Match",
-   "series": "ICC Cricket World Cup Qualifier Play-off · 23rd Match",
-   "fmt": "odi",
-   "a": "Nepal",
-   "b": "Namibia",
-   "start": 1797563700000,
-   "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-   "status": "Result"
-  },
   {
    "id": "espn-1529237",
    "name": "India vs Sri Lanka, 3rd ODI",
@@ -203,7 +192,7 @@
    "b": "New Zealand",
    "start": 1798241400000,
    "venue": "Melbourne Cricket Ground",
-   "status": "Live",
+   "status": "Match delayed by rain",
    "sq": {
     "Australia": [
      [
@@ -984,12 +973,6 @@
       "wk",
       0,
       0
-     ],
-     [
-      "Asa Tribe",
-      "bat",
-      0,
-      0
      ]
     ]
    }
@@ -1055,7 +1038,13 @@
       0
      ],
      [
-      "Matthew Kuhnemann",
+      "Sam Konstas",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Todd Murphy",
       "bowl",
       0,
       0
