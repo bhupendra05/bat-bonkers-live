@@ -1,5 +1,5 @@
 {
- "at": 1798349650409,
+ "at": 1798376588077,
  "list": [
   {
    "id": "espn-1561127",
@@ -181,7 +181,7 @@
    "b": "New Zealand",
    "start": 1798239600000,
    "venue": "Melbourne Cricket Ground",
-   "status": "Live",
+   "status": "Stumps",
    "sq": {
     "Australia": [
      [
@@ -307,6 +307,12 @@
       0
      ],
      [
+      "Michael Rae",
+      "bowl",
+      1,
+      0
+     ],
+     [
       "Daryl Mitchell",
       "all",
       1,
@@ -338,12 +344,6 @@
      ],
      [
       "Matt Henry",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Michael Rae",
       "bowl",
       1,
       0
@@ -396,7 +396,7 @@
    "b": "England",
    "start": 1798272000000,
    "venue": "SuperSport Park, Centurion",
-   "status": "Stumps",
+   "status": "Live",
    "sq": {
     "South Africa": [
      [
