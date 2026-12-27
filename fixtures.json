@@ -1,17 +1,6 @@
 {
- "at": 1798328262275,
+ "at": 1798349650409,
  "list": [
-  {
-   "id": "espn-1529237",
-   "name": "India vs Sri Lanka, 3rd ODI",
-   "series": "Sri Lanka tour of India 2026/27 · 3rd ODI",
-   "fmt": "odi",
-   "a": "India",
-   "b": "Sri Lanka",
-   "start": 1797669000000,
-   "venue": "Narendra Modi Stadium, Motera, Ahmedabad",
-   "status": "Result"
-  },
   {
    "id": "espn-1561127",
    "name": "Canada vs Uganda, 28th Match",
@@ -1300,6 +1289,17 @@
    "b": "Ireland",
    "start": 1800765000000,
    "venue": "Gaddafi Stadium, Lahore",
+   "status": "Scheduled"
+  },
+  {
+   "id": "espn-1539447",
+   "name": "New Zealand vs Sri Lanka, 1st T20I",
+   "series": "Sri Lanka tour of New Zealand 2026/27 · 1st T20I",
+   "fmt": "t20",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "start": 1800939600000,
+   "venue": "Hagley Oval, Christchurch",
    "status": "Scheduled"
   },
   {
