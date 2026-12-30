@@ -1,5 +1,5 @@
 {
- "at": 1798610807820,
+ "at": 1798639733990,
  "list": [
   {
    "id": "espn-1529239",
@@ -43,145 +43,7 @@
    "b": "Sri Lanka",
    "start": 1798378200000,
    "venue": "Maharashtra Cricket Association Stadium, Pune",
-   "status": "Result",
-   "sq": {
-    "India": [
-     [
-      "Vaibhav Sooryavanshi",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Abhishek Sharma",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Ishan Kishan",
-      "wk",
-      1,
-      0
-     ],
-     [
-      "Shreyas Iyer",
-      "bat",
-      1,
-      1
-     ],
-     [
-      "Tilak Varma",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Naman Dhir",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Shivam Dube",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Axar Patel",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Gurnoor Brar",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Varun Chakravarthy",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Mohammed Siraj",
-      "bowl",
-      1,
-      0
-     ]
-    ],
-    "Sri Lanka": [
-     [
-      "Pathum Nissanka",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Sineth Jayawardena",
-      "bat",
-      1,
-      0
-     ],
-     [
-      "Kusal Mendis",
-      "wk",
-      1,
-      1
-     ],
-     [
-      "Kamindu Mendis",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Dasun Shanaka",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Janith Liyanage",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Chamindu Wickramasinghe",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Tharindu Ratnayake",
-      "all",
-      1,
-      0
-     ],
-     [
-      "Vijayakanth Viyaskanth",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Eshan Malinga",
-      "bowl",
-      1,
-      0
-     ],
-     [
-      "Nuwan Thushara",
-      "bowl",
-      1,
-      0
-     ]
-    ]
-   }
+   "status": "Result"
   },
   {
    "id": "espn-1525673",
@@ -913,7 +775,101 @@
    "b": "Sri Lanka",
    "start": 1800050400000,
    "venue": "McLean Park, Napier",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Sri Lanka": [
+     [
+      "Kusal Mendis",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Asitha Fernando",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Avishka Fernando",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dilshan Madushanka",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Tharindu Ratnayake",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Mohamed Shiraz",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Vijayakanth Viyaskanth",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1539445",
@@ -924,7 +880,101 @@
    "b": "Sri Lanka",
    "start": 1800309600000,
    "venue": "Basin Reserve, Wellington",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Sri Lanka": [
+     [
+      "Kusal Mendis",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Asitha Fernando",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Avishka Fernando",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dilshan Madushanka",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Tharindu Ratnayake",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Mohamed Shiraz",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Vijayakanth Viyaskanth",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1564408",
@@ -935,7 +985,101 @@
    "b": "Ireland",
    "start": 1800419400000,
    "venue": "Gaddafi Stadium, Lahore",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Ireland": [
+     [
+      "Paul Stirling",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Mark Adair",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Curtis Campher",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Cade Carmichael",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "George Dockrell",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Stephen Doheny",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Gavin Hoey",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Matt Hollard",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Matthew Humphreys",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Liam McCarthy",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Byron McDonough",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jordan Neill",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Harry Tector",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Tim Tector",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Lorcan Tucker",
+      "wk",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1529244",
