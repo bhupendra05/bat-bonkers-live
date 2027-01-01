@@ -1,17 +1,6 @@
 {
- "at": 1798746477710,
+ "at": 1798766497511,
  "list": [
-  {
-   "id": "espn-1529239",
-   "name": "India vs Sri Lanka, 2nd T20I",
-   "series": "Sri Lanka tour of India 2026/27 · 2nd T20I",
-   "fmt": "t20",
-   "a": "India",
-   "b": "Sri Lanka",
-   "start": 1798119000000,
-   "venue": "Barabati Stadium, Cuttack",
-   "status": "Result"
-  },
   {
    "id": "espn-1528713",
    "name": "Australia vs New Zealand, 3rd Test",
@@ -1101,7 +1090,101 @@
    "b": "Sri Lanka",
    "start": 1800568800000,
    "venue": "University Oval, Dunedin",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Sri Lanka": [
+     [
+      "Kusal Mendis",
+      "wk",
+      0,
+      1
+     ],
+     [
+      "Sonal Dinusha",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Asitha Fernando",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Avishka Fernando",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Janith Liyanage",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dilshan Madushanka",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Eshan Malinga",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Kamindu Mendis",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Pathum Nissanka",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Pavan Rathnayake",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Tharindu Ratnayake",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Dasun Shanaka",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Mohamed Shiraz",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Vijayakanth Viyaskanth",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Dunith Wellalage",
+      "bowl",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1564409",
@@ -1156,6 +1239,17 @@
    "b": "Australia",
    "start": 1801195200000,
    "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+   "status": "Scheduled"
+  },
+  {
+   "id": "espn-1539449",
+   "name": "New Zealand vs Sri Lanka, 3rd T20I",
+   "series": "Sri Lanka tour of New Zealand 2026/27 · 3rd T20I",
+   "fmt": "t20",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "start": 1801353600000,
+   "venue": "Saxton Oval, Nelson",
    "status": "Scheduled"
   },
   {
