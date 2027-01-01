@@ -1,5 +1,5 @@
 {
- "at": 1798766497511,
+ "at": 1798796418359,
  "list": [
   {
    "id": "espn-1528713",
@@ -1195,7 +1195,101 @@
    "b": "Ireland",
    "start": 1800592200000,
    "venue": "Gaddafi Stadium, Lahore",
-   "status": "Scheduled"
+   "status": "Scheduled",
+   "sq": {
+    "Ireland": [
+     [
+      "Paul Stirling",
+      "all",
+      0,
+      1
+     ],
+     [
+      "Mark Adair",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Curtis Campher",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Cade Carmichael",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "George Dockrell",
+      "all",
+      0,
+      0
+     ],
+     [
+      "Stephen Doheny",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Gavin Hoey",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Matt Hollard",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Matthew Humphreys",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Liam McCarthy",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Byron McDonough",
+      "bowl",
+      0,
+      0
+     ],
+     [
+      "Jordan Neill",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Harry Tector",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Tim Tector",
+      "bat",
+      0,
+      0
+     ],
+     [
+      "Lorcan Tucker",
+      "wk",
+      0,
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "espn-1564410",
